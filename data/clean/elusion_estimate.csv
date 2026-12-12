@@ -1,0 +1,2 @@
+discarded_band,pairs_in_band,proxy_same_ncid_hits,proxy_rate,wilson_low,wilson_high,estimated_missed_pairs_low,estimated_missed_pairs_high,note
+0.55-0.70,37144,0,0.0,0.0,0.00010341381449198382,0.0,3.8,Weak proxy only: same ncid. True elusion needs human labels on a random discarded sample.

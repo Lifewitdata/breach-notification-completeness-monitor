@@ -1,0 +1,7 @@
+event_id,stage,decision,score_band,actor,version,note
+evt_d6c9206c027d,blocking,candidate_generated,n/a,system,person_list_v1,surname soundex + birth year
+evt_5689fc411674,scoring,auto_merge,>=0.90,system,person_list_v1,threshold from validation F1
+evt_55828bbee632,scoring,human_review,0.70-0.90,analyst,person_list_v1,ambiguous pair queued
+evt_0b1acb9cd5fb,scoring,auto_separate,<0.70,system,person_list_v1,eligible for elusion sample
+evt_b84ea48faacf,clustering,cluster_created,n/a,system,person_list_v1,union-find transitive closure
+evt_3f37bd9e8c7b,signoff,list_frozen,n/a,lawyer,person_list_v1,versioned notification list

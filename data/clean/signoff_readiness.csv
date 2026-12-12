@@ -1,0 +1,6 @@
+kpi,value,gate
+auto_merge_precision_target,0.9668,>=0.95
+benchmark_recall,0.9842,report with CI
+review_queue_pairs,7157.0,all high priority cleared
+duplicate_clusters,371.0,sample audited
+elusion_sample_labelled,0.0,required before sign-off

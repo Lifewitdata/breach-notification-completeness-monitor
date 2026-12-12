@@ -1,0 +1,2 @@
+rows,county,active_pct,missing_phone_pct,missing_middle_name_pct,missing_address_pct,unique_ncid,duplicate_ncid_records,exact_name_birth_duplicates,cities,zip_codes,birth_year_min,birth_year_max
+297672,DURHAM,74.11,48.09,14.6,0.0,297672,0,8133,10,18,1900,2008

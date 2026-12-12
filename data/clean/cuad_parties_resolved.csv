@@ -1,0 +1,1922 @@
+entity_id,contracts,mentions,name_variants,example_party
+org_62f2f0f1eff1,25,25,1,Distributor
+org_34eac228f156,18,18,1,Licensee
+org_cd1362b481ce,14,14,1,Licensor
+org_b6c45863875e,13,13,1,Customer
+org_13d853006f71,12,12,1,Sponsor
+org_4087b6426d9a,11,11,1,CONSULTANT
+org_948fe603f61d,11,11,1,Client
+org_06ef8e28bd4c,10,10,1,Party B
+org_07a0392046b7,10,10,1,Party A
+org_d4f0bc5a29de,9,9,1,Agent
+org_8be2e28a473f,8,8,1,Shipper
+org_b9776d7ddf45,8,8,1,"the ""Company"""
+org_35dd3fdc32e9,7,7,1,Franchisee
+org_f5a46d562f40,7,7,1,Reseller
+org_0605921517ed,6,6,3,"each a ""Party"" and together the ""Parties"
+org_2c7e34291dba,6,6,1,CONTRACTOR
+org_4c1029697ee3,6,6,1,Owner
+org_88fa0d759f84,6,6,1,Developer
+org_955ed10b73d6,6,6,1,Supplier
+org_a4279eae47aa,6,6,1,Seller
+org_ec0479468b07,5,9,1,"VerticalNet, Inc."
+org_233c3c2c5962,5,5,1,Adviser
+org_2cbb9e58bf3b,5,5,1,Bank of America
+org_672a81ef923e,5,5,1,Premier
+org_6dbd0f28d0d9,5,5,1,Buyer
+org_7906cf773848,5,5,1,"Premier Nutrition Company, LLC"
+org_85555477f8ae,5,5,1,Transporter
+org_f796e2f28ae5,5,5,1,Trust
+org_81e1c7698c14,4,8,1,"Excite, Inc."
+org_031b4afb8154,4,4,1,SpinCo
+org_1219b59e7d45,4,4,1,FEDERATED INVESTMENT MANAGEMENT COMPANY
+org_16848ccdaf31,4,4,1,FASC
+org_33c83fea4121,4,4,1,the Customer
+org_4381dc2ab142,4,4,1,Bank
+org_5bcb35d0033a,4,4,1,Purchaser
+org_630ba09448af,4,4,1,Vendor
+org_67a7743cdaba,4,4,1,Heritage
+org_776cb326ab0c,4,4,1,Fox
+org_8b86832e7d62,4,4,3,"each a ""Party"", collectively ""Parties"""
+org_b0e6f4fdbd59,4,4,1,"Bank of America, N.A."
+org_d994a8bec8cb,4,4,1,FEDERATED ADVISORY SERVICES COMPANY
+org_35ab2b8fa9e0,3,5,1,NETGEAR
+org_5773c26b1db8,3,4,1,"ScanSource, Inc."
+org_0de34cc4fb11,3,3,1,"Fox Mobile Entertainment, Inc."
+org_10002859ace9,3,3,1,"""Manufacturer"")"
+org_217593319cbf,3,3,1,"Cardlytics, Inc."
+org_374a27c84b31,3,3,1,"Bravatek Solutions, Inc."
+org_5803587e6791,3,3,1,Carrier
+org_5c4c1964340a,3,3,1,"""Provider"""
+org_639f78fb7729,3,3,1,Fund
+org_6a38d19a1e87,3,3,1,PCQ
+org_6ced19c04c34,3,3,2,"Remarketing Agents,"
+org_78bba938075f,3,3,1,Ingram Micro
+org_7ccf0b943d2a,3,3,2,Gridiron BioNutrients™
+org_830e7df7bb17,3,3,1,"PC Quote, Inc."
+org_916a98f0fa2a,3,3,1,IBM
+org_9670229f62aa,3,3,1,"Beijing Yisheng Leju Information Services Co., Ltd."
+org_a456a77530cd,3,3,1,"the ""Licensee"""
+org_b1e78dc9f535,3,3,1,ABW
+org_bb0347a468d9,3,3,1,you
+org_c4d0e2131d06,3,3,1,International Business Machines Corporation
+org_cbd02d52693c,3,3,1,"Beijing SINA Internet Information Service Co., Ltd."
+org_e73b79a0b10f,3,3,1,Cisco
+org_eb3e1e61e49e,3,3,1,FRANCHISOR
+org_0bfec032f613,2,4,1,"Kubient, Inc."
+org_9cd39ac611ac,2,4,1,"Xencor, Inc."
+org_dd8e350dd9b6,2,4,1,CORIO
+org_f141f8d3d52d,2,4,1,MediWound Ltd.
+org_68578352a05c,2,3,1,UTEK Corporation
+org_69d9f7657d4a,2,3,1,Pfizer Inc.
+org_e7ad1a5b2185,2,3,1,VNUE INC
+org_03196785a2ca,2,2,1,"Stremicks Heritage Foods, LLC"
+org_03d745ea7979,2,2,1,Aduro
+org_068c939195a2,2,2,1,"THE GRILLED CHEESE TRUCK, INC."
+org_06e55b633481,2,2,1,Operator
+org_096750100eee,2,2,1,"(""NFLA-NC"")"
+org_0b514913789f,2,2,1,Association
+org_0ddaa061743d,2,2,1,"formerly known as Tarzan HoldCo, Inc.),"
+org_180b988a36f6,2,2,1,Executive
+org_19c9ca973d42,2,2,1,Beijing Sun Seven Stars Culture Development Limited
+org_1c06301eccf4,2,2,1,Telia AB (publ)
+org_229a4b0753f7,2,2,1,AIG
+org_254ca29ca862,2,2,1,Savings Association   Insurance  Fund
+org_2a3ea2930f1b,2,2,1,FDIC
+org_2fdc0177057d,2,2,1,"''Employee"""
+org_304fd2184011,2,2,1,MD Anderson
+org_33c5ca5095ad,2,2,1,"PennTex North Louisiana Operating, LLC"
+org_34a1d68e7bbb,2,2,1,National Football League Alumni - Northern California Chapter
+org_365b0457d9ae,2,2,1,Peregrine/Bridge Transfer Corporation
+org_36601f8632fb,2,2,1,The University of Texas M. D. Anderson Cancer Center
+org_372c74ea8827,2,2,1,Diplomat
+org_3e66cf75f573,2,2,1,"A.B. Watley, Inc."
+org_3e6f3ef30c93,2,2,1,AFFILIATE
+org_3eefbef3cf76,2,2,1,NCM
+org_47cbbbbb1571,2,2,1,"each individually ""a Party,"" and collectively, ""the Parties."""
+org_481c9caf42d5,2,2,1,"the ""Licensor"""
+org_48c0fc87419a,2,2,1,MHC
+org_4a1d3270a608,2,2,1,Marketing Affiliate
+org_4a3c3beb9d29,2,2,1,Servicer
+org_4b690d65bd90,2,2,1,REYNOLDS CONSUMER PRODUCTS LLC
+org_4d040d3f6466,2,2,1,your
+org_50cb3d000873,2,2,1,Talent
+org_535c6f8eb511,2,2,1,Issuer
+org_5ed275579795,2,2,1,Federal  Deposit Insurance  Corporation
+org_605da22885fd,2,2,1,"PLAYBOY.COM, INC."
+org_665d0698dbc8,2,2,1,"Recipient"""
+org_690c95075448,2,2,1,Teleglobe USA Inc.
+org_69e03750027e,2,2,1,Principal
+org_6ee4a469cd4e,2,2,1,Manager
+org_6f9e17c870de,2,2,1,"Japan Telecom Co., Ltd."
+org_708ee5ac383c,2,2,1,BioAmber
+org_709b226f8b7f,2,2,1,KATHY WHITWORTH
+org_70e35b4fb55c,2,2,1,IREYA B.V
+org_78587c41ed99,2,2,1,Integrity
+org_7bcb08f7d090,2,2,2,Blackstone Holdings II L.P.
+org_7da1b3b40fd3,2,2,1,"""Licensing"" and together with Seller, ""Arizona"""
+org_81b26b631a90,2,2,2,GTE Intelligent Network Service Incorporated
+org_874483b5cf30,2,2,1,"AHF Holding, Inc."
+org_87dbb7cc3a76,2,2,1,BioAmber S.A.S.
+org_894b9e585254,2,2,1,AZUL LINHAS AÉREAS BRASILEIRAS S/A
+org_89a42a50638d,2,2,1,HOFV
+org_8e1fea021adc,2,2,1,"Stremick's Heritage Foods, LLC"
+org_8e3d490d9e1c,2,2,1,"HOF Village, LLC"
+org_8ecf9a35c255,2,2,1,SQUARE TWO GOLF INC.
+org_8efdf55724c9,2,2,1,Employer
+org_91a3bf98b779,2,2,1,"National Football League Alumni, Inc"
+org_97d5a792565c,2,2,1,"NEON Systems, Inc."
+org_9895bf2ca40f,2,2,1,"the ""Company"" and together with Buyer the ""Buyer Entities"""
+org_a2eeb668bf06,2,2,1,Bravatek
+org_a338f8567b24,2,2,1,"Eco Science Solutions, Inc."
+org_a3dffa821cbf,2,2,1,"(""NFLA"")"
+org_a9bbae3d6bfa,2,2,1,"Cargill, Incorporated"
+org_ad25f69a1c44,2,2,1,"Food For Athletes, Inc"
+org_adca90f6b729,2,2,1,"American International Group, Inc."
+org_adfcb7e566a7,2,2,1,AFI Licensing LLC
+org_b05c358af169,2,2,1,Flextronics Israel Ltd.
+org_b7c98ae578db,2,2,1,"InnerScope Hearing Technologies, Inc."
+org_b91bf0e0084f,2,2,1,Cargill
+org_b9abcae73cc3,2,2,1,"collectively the ""Parties."""
+org_bf435c043169,2,2,1,Armstrong Hardwood Flooring Company
+org_bf9fa7de520d,2,2,1,KPN Telecom B.V.
+org_c1e0d062c59f,2,2,1,Vitamin Shoppe Industries Inc.
+org_c770ef7d03b6,2,2,1,"the ""Agent"""
+org_c9515b0425eb,2,2,1,"(hereinafter collectively called ""Parties"" and individually called ""Party""),"
+org_c9b2d53d394c,2,2,1,"Aduro Biotech, Inc."
+org_cb8367939aa4,2,2,1,Master Franchisee
+org_cbadb0541182,2,2,1,The Associated Press
+org_d074982bb394,2,2,1,"Glu Mobile, Inc. f/k/a Sorrent, Inc."
+org_d3d108b4bb4c,2,2,1,"(collectively the ""Company"")."
+org_d61ac78080c7,2,2,1,PELICAN DELIVERS INC.
+org_d83e29cf709c,2,2,1,AT&T
+org_d9e218ac870d,2,2,1,"""Celebrity"
+org_db32e81b1872,2,2,1,"YOU ON DEMAND HOLDINGS, INC."
+org_dca89f6476d6,2,2,1,"Cisco Systems, Inc."
+org_de136492ec51,2,2,1,American General Life Insurance Company
+org_df22016bdd63,2,2,1,Investor
+org_e3c034adb626,2,2,1,"(each of Arizona on the one hand and the Buyer Entities on the other hand, a ""Party"" and collectively, the ""Parties"")"
+org_e7dadf11dca8,2,2,1,Parties
+org_e8712416a20d,2,2,1,"Bruyette & Woods, Inc."
+org_eda02bf6a6ac,2,2,1,"Armstrong Flooring, Inc."
+org_efca8adf9847,2,2,1,Service Provider
+org_efed621d59e1,2,2,1,"KIOSK CONCEPTS, INC."
+org_f0abdfa7dd49,2,2,1,MRD Operating LLC
+org_f3dc92d2432c,2,2,1,Singapore Telecommunications Limited
+org_f929ec323783,2,2,1,Promoter
+org_f98c9d9340dc,2,2,1,SAIF
+org_bfc192468832,1,4,4,"Clarus IV-B, L.P."
+org_ced9b93a2dc2,1,4,4,MEZZANINE PARTNERS II ONSHORE LUX S.À R.L II
+org_f1eef327b5a5,1,3,1,E.piphany
+org_f67d9d77c340,1,3,1,Adaptimmune LLC
+org_0060058e5c95,1,2,1,LIFE TECHNOLOGIES CORPORATION
+org_006578e912f2,1,2,1,Vericel
+org_009c48627dbb,1,2,2,MPM ONCOLOGY IMPACT MANAGEMENT GP LLC
+org_02723ee87ff3,1,2,2,"together with its successors and permitted assigns, ""Vivint Solar"""
+org_03310c19b984,1,2,1,"WebMD, Inc."
+org_056391c81a36,1,2,1,PcoMed
+org_09fe1ffd64b9,1,2,1,ADAMS GOLF
+org_0b090df73dae,1,2,1,Wildform
+org_0c7f11ecf423,1,2,1,"World Book, Inc."
+org_0d061320c66f,1,2,1,MEDIANET GROUP TECHNOLOGIES
+org_11d1d5d57023,1,2,1,SCIENTIFIC PRODUCTS PHARMACEUTICAL CO. LTD
+org_1762183ff78a,1,2,1,Equidata
+org_17bfcbd42207,1,2,1,"TrueLink, Inc."
+org_17df5ec444ab,1,2,1,"MacroGenics, Inc."
+org_183cd2e27dee,1,2,1,Centrack International
+org_18c3aa2628ad,1,2,2,Blackstone Clarus GP L.L.C
+org_1997677e195c,1,2,1,"DRAGON SYSTEMS, INC."
+org_1b8ae549a517,1,2,1,Monsanto
+org_1fd2154db507,1,2,1,"Changepoint, Inc."
+org_245eb0e5d0ef,1,2,1,The Scotts Company LLC
+org_253535398008,1,2,1,"Phreesia, Inc."
+org_295748376068,1,2,1,Axiometric
+org_2e8119f3bf3a,1,2,1,Erchonia
+org_322fc5501d4d,1,2,1,"Sonos, Inc."
+org_336ac15fe120,1,2,1,Consolidated Artists  Inc.
+org_3378c757f2cb,1,2,1,Torvec
+org_345ab89fc611,1,2,1,Charity Tunes
+org_349308554223,1,2,1,Mobimagic
+org_34b97ce275d7,1,2,1,LeadersOnline
+org_34c8768f9d68,1,2,1,DGT
+org_34d81d98d293,1,2,1,"Wade Enterprises, LLC"
+org_37f084486287,1,2,1,Cerus Corporation
+org_3e8a2171ddb2,1,2,1,PivX Corporation
+org_3fe5bd1f2a41,1,2,1,"VAPOTHERM, INC."
+org_401909774384,1,2,1,"EUTECTIX, LLC"
+org_426ae60135fb,1,2,1,"ANTHEMIC, LLC"
+org_4594ed479b70,1,2,1,Porex
+org_46057d42ab98,1,2,1,NetGrocer
+org_4644b66b6fed,1,2,1,SutroVax
+org_489e5c315a70,1,2,1,Moelis & Company Holdings LP
+org_4953cc520b7e,1,2,1,Ehave
+org_4e532bf5c8b0,1,2,1,Ashworth
+org_4e8b72f8e299,1,2,1,"CNET, Inc."
+org_4f76dee5959c,1,2,1,Global Energy
+org_51144a71aeee,1,2,1,"VOTOCAST, Inc."
+org_5193bf132677,1,2,1,"BIOCEPT, INC."
+org_5446c272311e,1,2,1,Theravance
+org_54caafa49296,1,2,1,Converge
+org_554e85558c7a,1,2,1,Percy Rockdale
+org_57082aa58892,1,2,2,"VÄRDE INVESTMENT PARTNERS, L.P."
+org_573e2b1dbe2d,1,2,1,Green Cross Corp.
+org_57afdd583b37,1,2,1,"WYZZ, Inc."
+org_5a24f621aa60,1,2,1,"Conformis, Inc."
+org_5a46deb240ff,1,2,1,CARDAX
+org_5bbca0595496,1,2,1,Energous Corporation
+org_60d707583c55,1,2,1,the Owner
+org_6838d655ae63,1,2,1,XIMAGE
+org_6849aacb3fd8,1,2,1,"PEY DIRT, INC."
+org_6896a8909ac5,1,2,1,INKTOMI CORPORATION
+org_6b23a5a59068,1,2,1,"I-ON INTERACTIVE, INC."
+org_6b647980d990,1,2,1,iVillage
+org_6ff42cf3e489,1,2,1,EZJR
+org_7171ed93316a,1,2,1,Achaogen Inc.
+org_719bde78f380,1,2,1,"Kathy Ireland, Inc."
+org_732816d4f39c,1,2,1,Tsinghua Unigroup
+org_7422c50b454c,1,2,1,Dexcel
+org_7953047b47a0,1,2,1,"(""Equifax"")"
+org_7a92654dfe14,1,2,1,OntoChem GmbH
+org_7e23f97f6528,1,2,1,"Commerce One, Inc."
+org_7ea98ddbd2bd,1,2,1,Pacific Gateway Exchange
+org_7f12d4c763b7,1,2,1,"Hemispherx Biopharma, Inc."
+org_80daf15e57af,1,2,1,Intuit Inc.
+org_8502806f6baa,1,2,2,"Yorkville Advisors Global II, LLC"
+org_85982e6e18ae,1,2,2,PRAIRIE SECONDARY ACQUIROR E LP
+org_86c4c5c81431,1,2,1,iPass
+org_8815b03eb0c0,1,2,1,Pretzel Time
+org_8a8164cd499a,1,2,1,Impresse
+org_8b06f8d2a066,1,2,1,"ArTara, Inc."
+org_8bec72799846,1,2,1,"HIGH SPEED NET SOLUTIONS, INC."
+org_9062b6b177e4,1,2,2,White Hat Capital Partners GP LLC
+org_918c6c3eebe3,1,2,1,"NANTZ COMMUNICATIONS, INC."
+org_927adf928fb0,1,2,1,Diversinet Corp.
+org_971346bf57d1,1,2,1,"CONVERGTV, INC."
+org_984a52fde8f9,1,2,1,"NETZEE, INC."
+org_9ddc400d8b49,1,2,1,CERES
+org_9fbf261b62c1,1,2,1,Microsoft
+org_a0d13421d317,1,2,1,"WATER NOW, INC."
+org_a57e917b961f,1,2,1,YGP
+org_a858826f3c4a,1,2,1,Schoolpop
+org_a8c9c0a3e774,1,2,1,"(""MSCI"")"
+org_abda174983ae,1,2,1,"Depomed, Inc."
+org_ac6e560b48a3,1,2,1,IntriCon
+org_af9105c72293,1,2,1,"(""Certegy"")"
+org_b10be8738453,1,2,1,Newegg Inc.
+org_b11864e554d9,1,2,1,"ZOGENIX, INC."
+org_b118d6675814,1,2,1,drkoop.com
+org_b8e1272a3e41,1,2,2,"APOLLO LIFE ASSET, L.P."
+org_bb65c5904660,1,2,1,Microgenics Corporation
+org_bbdefa2950f4,1,2,1,Google
+org_c2d0a8d1936f,1,2,1,"Capital Resources, Inc."
+org_c3b3550aef16,1,2,1,"Reed's, Inc."
+org_c91a9e9ce075,1,2,2,"APOLLO CAPITAL MANAGEMENT GP, LLC"
+org_cac9b48a38ff,1,2,1,"I-ESCROW, INC."
+org_cc74ac663416,1,2,1,McDATA CORPORATION
+org_cd37e38d069f,1,2,1,"IMedicor, Inc"
+org_d1caf8602407,1,2,1,Fazync LLC
+org_d759d4de1273,1,2,1,Metavante Corporation
+org_d929222391c6,1,2,1,Go Call
+org_daa44781609d,1,2,2,"APOLLO MANAGEMENT HOLDINGS GP, LLC"
+org_dd04870863b0,1,2,1,CytoDyn Inc.
+org_e0a0f653f84e,1,2,1,Freedom Mortgage
+org_e2262d542bad,1,2,1,ELECTRAMECCANICA VEHICLES CORP.
+org_e2298d9e9f35,1,2,1,KALLO
+org_e462b0962d25,1,2,1,Bizzingo
+org_e8eb877aba4e,1,2,1,Emdeon Corporation
+org_e9f8b2a13c50,1,2,1,DATEC (PNG) LIMITED
+org_eeb59fbfa95b,1,2,1,ScanSource Latin America
+org_ef2bcf47e29b,1,2,1,Photronics
+org_efaa908f1aa0,1,2,1,Bank of South Pacific Ltd
+org_f38a7bb96059,1,2,2,"HARVEST SMALL CAP PARTNERS GP, LLC"
+org_f45a0f533843,1,2,1,Farids
+org_f644b8da51d0,1,2,1,Lightbridge
+org_fa00c7eebb11,1,2,1,WESTERN COPPER CORPORATION
+org_fd332d1a7f7d,1,2,1,MP3.com
+org_002eb69f0df3,1,1,1,OAK RIDGE ENERGY TECHNOLOGIES INC
+org_0055241ebe67,1,1,1,"(Each or both of which shall  hereinafter be referred to as the ""PARTY"" or ""PARTIES,"" respectively)."
+org_0069327624d3,1,1,1,MINDA INDUSTRIES LIMITED
+org_00dacbc32dfb,1,1,1,"ESPACIO INFORMATION TECHNOLOGY, SA."
+org_00ea76de6ef7,1,1,1,"Purchaser and Merchant are collectively the ""Parties."""
+org_013489cc9362,1,1,1,"Transphorm, Inc."
+org_01820baab985,1,1,1,"CHONGQING ZONGSHEN AUTOMOBILE INDUSTRY CO., LTD."
+org_0190df5bc74f,1,1,1,M&I
+org_01cdfc416057,1,1,1,FNW
+org_01d4a0fcebc9,1,1,1,Offshore
+org_01dd32697664,1,1,1,"For purposes of this Agreement, Forty Niners SC and Sponsor may each be referred to individually as a ""Party"" and may be collectively referred to as the ""Parties."""
+org_02096db2b323,1,1,1,PJI
+org_020dc2295b4c,1,1,1,LEA
+org_0232c5817075,1,1,1,"Commnet Wireless, LLC"
+org_0242d3552bd6,1,1,1,UNIFORM INVESTCO GP LLC
+org_024591d02485,1,1,1,"CARDAX and CAPSUGEL are each a ""Party"" and together constitute the ""Parties"""
+org_0323eeb8b2e7,1,1,1,Racing
+org_03364299b7ef,1,1,1,"hereinafter BII an XENCOR each shall also be called ""Party"" and collectively ""Parties"" as the case may be)."
+org_035b00c2b3d0,1,1,1,CPDC
+org_036f2987cd44,1,1,1,"MacroGenics and Green Cross may be referred to herein individually as a ""Party"" or collectively as the ""Parties."
+org_037d958fdfdd,1,1,1,"Michael T. Murray, N.D"
+org_03c7d91f7aa9,1,1,1,"on behalf of itself and its retail affiliates and subsidiaries (collectively, ""Constellation"")"
+org_0434b4432cd0,1,1,1,"""Parties"" means DD and MBRK collectively."
+org_043b3b1597d3,1,1,1,Novo Integrated Sciences Inc.
+org_0454ffa9ef3a,1,1,1,"Aventis, Inc."
+org_049d3c25830e,1,1,1,Kes 7 Capital Inc
+org_04a2ed4ee1c4,1,1,1,"Premier Biomedical, Inc."
+org_04ad9fa1d7d7,1,1,1,Guarantors
+org_04b5eb57666c,1,1,1,"(""Roche US""; Roche Basel and Roche US together referred to as ""Roche"")"
+org_05423c4b190b,1,1,1,"ABG-Shaq, LLC"
+org_054d1a10a8cf,1,1,1,Apollo Endosurgery
+org_0555085089eb,1,1,1,GROUPE PARAMEUS CORP
+org_056d4ffb24ce,1,1,1,ATHENE USA CORPORATION
+org_05b4ea923498,1,1,1,White Hat Strategic Partners LP
+org_0600c79833cc,1,1,1,BOSCH
+org_060cfc7bf563,1,1,1,"Stallings Capital Group Consultants, Ltd."
+org_063b052b6cca,1,1,1,"JVLS, LLC"
+org_064bd577b068,1,1,1,TouchStar
+org_06c7bf68c7c6,1,1,1,"""FG"" or ""FibroGen"""
+org_06cb75f13272,1,1,1,Partners
+org_0724ddee37ee,1,1,1,Gridiron
+org_072d8c435082,1,1,1,"TLP Management Services, LLC"
+org_073167692b1b,1,1,1,CHINA ECONOMIC INFORMATION SERVICE OF XINHUA NEWS AGENCY
+org_073ad4ac469e,1,1,1,HOVIONE INTER AG
+org_0745b59849d2,1,1,1,Snowy August Fund I LP
+org_07bd5756d538,1,1,1,"(MS and MSCI individually referred to as a ""Party"" and collectively as the ""Parties"")."
+org_07eb034ef711,1,1,1,GRC
+org_0802864d129a,1,1,1,sales agent
+org_08239af6d63f,1,1,1,"""Supplier"" or ""Fonterra"""
+org_082957d2780e,1,1,1,THE HERTZ CORPORATION
+org_0835a8084423,1,1,1,British Telecommunications pIc
+org_083c4cd5ba76,1,1,1,"MTS, INC."
+org_085337e3438c,1,1,1,I-AM Capital Acquisition Company
+org_086eb644327d,1,1,1,PaperExchange
+org_0923f819b3b7,1,1,1,"""we,"" ""us,"" or ""our"""
+org_0987a811cb80,1,1,1,HEMISPHERX
+org_0987c0067977,1,1,1,"HPS INVESTMENT PARTNERS, LLC"
+org_09a5863e79cc,1,1,1,"WatchGuard Technologies, Inc."
+org_09a64194b1ee,1,1,1,Synchron
+org_09f6d531775c,1,1,1,Hoffmann-La Roche Inc
+org_0a0d53527108,1,1,1,"Bellicum Pharmaceuticals, Inc."
+org_0a109c7f6597,1,1,1,theglobe
+org_0a151da15078,1,1,1,Watchit Media
+org_0a367b92cf0b,1,1,1,SENDER
+org_0a67a54e0dce,1,1,1,"THE VÄRDE SKYWAY FUND G.P., L.P."
+org_0a6981a56ee7,1,1,1,Martin Operating Partnership L.P.
+org_0a7d9e6055d0,1,1,1,Arkansas Western Pipeline Company
+org_0aa0ca03a907,1,1,1,"Dova and Valeant are each referred to individually as a ""Party"" and together as the ""Parties""."
+org_0adadd2ccd80,1,1,1,"Tiger Capital Group, LLC"
+org_0b086585861d,1,1,1,SAN DIEGO BALLPARK FUNDING LLC SPONSOR
+org_0b2fc186020c,1,1,1,"Theravance and GSK may be referred to as a ""Party"" or together, the ""Parties""."
+org_0b5476ec17c4,1,1,1,"""Athlete"" and together with Wade Enterprises, collectively ""Wade"")"
+org_0b70aade1cdd,1,1,1,"collectively,  Business Affiliate and UDC may be referred to collectively as the ""Parties"" and singularly as a (""Party"")"
+org_0b8305eb465c,1,1,1,"Metromedia Fiber Network Services, Inc."
+org_0c0ad1c73468,1,1,1,"Dai Nippon Printing Co., Ltd."
+org_0c25a764570f,1,1,1,HSNS
+org_0c3d0c17f43f,1,1,1,PJMF
+org_0c759ccc8e81,1,1,1,GSMS
+org_0c7ebbe11a31,1,1,1,"TransMontaigne Management Company, LLC"
+org_0d1d9a5dc931,1,1,1,MG Capital Parties
+org_0d4bf5b068aa,1,1,1,FCC
+org_0d729df097d7,1,1,1,People's Government of Fenyi County
+org_0d7642bc2a1b,1,1,1,"NATIONAL FOOTBALL MUSEUM, INC."
+org_0d959ba79ee3,1,1,1,"MEZZANINE PARTNERS - OFFSHORE INVESTMENT MASTER FUND II, L.P."
+org_0f01bb43f8d4,1,1,1,Seminole Indian Company
+org_0f1195f0903d,1,1,1,Co-Trustee
+org_0f14139a9f33,1,1,1,ADAM D. PORTNOY
+org_0f387a8f53ed,1,1,1,Forty Niners SC Stadium Company LLC
+org_0f7ea3bc5c83,1,1,1,Eurofarma Laboratórios S.A.
+org_0fdccda10a43,1,1,1,Aitan Zacharin
+org_0fe3f58d73ef,1,1,1,"Marathon Partners Equity Management, LLC"
+org_0fef498632b0,1,1,1,"the ""Investment Adviser"""
+org_0fef65463b6d,1,1,1,PPI
+org_0ffb2dac4ce4,1,1,1,NIGEL CROCKETT
+org_100c7192c8ef,1,1,1,"Marv Enterprises, LLC"
+org_10304c334083,1,1,1,"Cibelli Research & Management, LLC"
+org_104438af73fa,1,1,1,SCULPTOR CAPITAL HOLDING CORPORATION
+org_107983e86bee,1,1,1,Bankers Bank
+org_10ae2435140b,1,1,1,"the company set forth below (""Company"") (each, individually, a ""party"" and collectively, ""parties""):"
+org_10f5fd4dbad8,1,1,1,Oceanic Time Warner Cable
+org_110eabe25867,1,1,1,Software Publishers
+org_111ca9c3b1d8,1,1,1,"OMAHA EQUITY AGGREGATOR, L.P."
+org_11cdb95fb1c1,1,1,1,"""we,"" ""us,"" ""our"" or ""Franchisor"""
+org_12217b3c86d7,1,1,1,"Zebra Technologies International, LLC"
+org_12a667c9be6f,1,1,1,Naked
+org_134d149566d1,1,1,1,"Sutro Biopharma, Inc."
+org_137248eaf62f,1,1,1,"Globe Telecom, Inc."
+org_13ba1f5228aa,1,1,1,EuroMedia Holdings Corp.
+org_14170f8ec7b0,1,1,1,"Allison Transmission Holdings, Inc."
+org_144c84725568,1,1,1,Technical Casino Supplies Ltd
+org_14779a917d92,1,1,1,Roche Basel
+org_14891c07c4e2,1,1,1,"GSI Technology, Inc."
+org_14a7c3bd205a,1,1,1,"Gulf Oil Lubricants India, Ltd, a public limited company incorporated in India (""Gulf India""), is executing this Agreement solely for purposes of Section 1(c) [Confidentiality; Non-competition; Non-solicitation]."
+org_14b1b8fee24d,1,1,1,"Meet Group, Inc."
+org_14d2f41b32da,1,1,1,SAP AFRICA
+org_150ac8fa6e62,1,1,1,HPIL ENERGYTECH Inc.
+org_15708eb3cc8d,1,1,1,"""Zebra"" and the ""Distributor"" are referred to collectively as 'Parties"" and individually as a ""Party""."
+org_1571af6e8821,1,1,1,HPS
+org_15c04d7a7662,1,1,1,Sanofi Pasteur S.A.
+org_15c609020075,1,1,1,PrimeCall
+org_15edf448fe49,1,1,1,WBLS-WLIB LLC
+org_160f55dcea96,1,1,1,SUNWAI Technology
+org_16147f115372,1,1,1,"Sucampo Pharmaceuticals, Inc."
+org_17000f721414,1,1,1,"(individually, a ""Party""; collectively, the ""Parties"")."
+org_173a04fd0635,1,1,1,KCI
+org_17514f5f5b5c,1,1,1,"ChipMOS and Tsinghua Unigroup shall collectively be referred to as the ""Parties."""
+org_176cabb3b2b5,1,1,1,Oaktree US
+org_1795ca6a2937,1,1,1,sometimes commonly referred to as the Parties
+org_17c190e3278d,1,1,1,Ultrallne (Bermuda) Limited
+org_17ca2a650032,1,1,1,"Sierra Mountain Minerals, Inc."
+org_17f3e603fdc7,1,1,1,Integra LifeSciences Corporation
+org_180ac55a59d5,1,1,1,PROFOUND MEDICAL INC.
+org_1859fee75a05,1,1,1,Domini Social Investments LLC
+org_185f5cf76387,1,1,1,"Beijing Baidu Netcom Science and Technology Co., Ltd."
+org_1880e6f26204,1,1,1,GARRETT MOTION INC.
+org_1912ff127273,1,1,1,VERIZON ABS LLC
+org_193ef834beab,1,1,1,"Sucampo Pharma, LLC."
+org_1948760999bc,1,1,1,Timothy Cabrera
+org_1963569e9b14,1,1,1,TOM Online Inc.
+org_196add9a14e4,1,1,1,Cable & Wireless Global Network Limited
+org_19bd823e0d7b,1,1,1,"YourNetPlus.com, Inc."
+org_19c81596bfab,1,1,1,TRUE NORTH ENERGY CORP.
+org_19e20b6ece9d,1,1,1,YEC
+org_19ebfe0378f4,1,1,1,Alamogordo   Financial   Corporation
+org_1a24622cb365,1,1,1,"SPORT-HALEY, INC."
+org_1a3e9f249b66,1,1,1,AGI
+org_1a64c07bc446,1,1,1,TEKNIK DIGITAL ARTS INC.
+org_1a7aef35d189,1,1,1,"collectively referred to as the ""Parties"" and individually, a ""Party"""
+org_1a7f956fa7a6,1,1,1,"D-Beta One EQ, Ltd."
+org_1ac36d5b89b1,1,1,1,TELKOM SOUTH AFRICA LIMITED
+org_1ae2a436722d,1,1,1,PSS
+org_1ae5c62fe93f,1,1,1,"Zounds Hearing, Inc."
+org_1afd22faec28,1,1,1,"Shipper and Transporter may be referred to herein individually as a ""Party"" or collectively as the ""Parties""."
+org_1b16c9c6e113,1,1,1,Dundee Securities Ltd
+org_1b34c01e38be,1,1,1,"""El Pollo Loco"" or ""Franchisor"""
+org_1b57e4260b8f,1,1,1,New China Media LLC
+org_1b5c457abde8,1,1,1,HERC
+org_1b87af821ade,1,1,1,"Reinsurance Group of America, Incorporated"
+org_1b944c208d0b,1,1,1,Eliance Corporation
+org_1ba53bf60fc8,1,1,1,Munksgaard A/S
+org_1bbc6e351edd,1,1,1,The Victory Portfolios
+org_1be0db3eca8b,1,1,1,PHLVIC
+org_1be21a93cdca,1,1,1,"bw-3 FRANCHISE SYSTEMS, INC."
+org_1c27324f0137,1,1,1,Snap
+org_1c42b8e40868,1,1,1,Electric City of Illinois LLC
+org_1c60e9b95c9c,1,1,1,TOUCHSTAR SOFTWARE CORPORATION
+org_1c67866917cb,1,1,1,d/b/a Recreation USA
+org_1c907c716adf,1,1,1,"Anixa Biosciences, Inc."
+org_1ca52dd2eb83,1,1,1,Celebrity Speakers
+org_1ca7ad11de3f,1,1,1,"Each of the foregoing parties is referred to herein as a ""Party"" and together as the ""Parties""."
+org_1d0fea39ec33,1,1,1,Party
+org_1d30aeb6f2b6,1,1,1,BIA GP L.L.C.
+org_1d5f67286106,1,1,1,"PreCheck Health Services, Inc."
+org_1d8a64cae3dc,1,1,1,"Ginkgo Bioworks, Inc."
+org_1d8eabd59706,1,1,1,"Pfizer and Exact may each be referred to herein individually as a ""Party"" and collectively as the ""Parties""."
+org_1d991e26e250,1,1,1,Tri City National Bank
+org_1dc7c5d53f42,1,1,1,Cremer
+org_1dd6350c4c0e,1,1,1,"ShenZhen JingWei Communication Co., Ltd"
+org_1defeed865aa,1,1,1,The seller:
+org_1e103fdeb16c,1,1,1,Columbia
+org_1e3f9accd971,1,1,1,"Customer and Philips hereinafter also collectively referred to as the ""Parties"" and individually as a ""Party""."
+org_1e43f7cdbaba,1,1,1,The party  or  parties  specified as the Principals on SCHEDULE 1                attached hereto
+org_1e7e67d2bb5a,1,1,1,Telia North America Inc.
+org_1ebb3de9307e,1,1,1,HGF
+org_1f1a0b9b32ac,1,1,1,MORPHO
+org_1f354df7e7fe,1,1,1,CEIS
+org_1f447ad91b68,1,1,1,Tadeo E-Commerce Corp.
+org_1f8afd1e290c,1,1,1,Mario Cibelli
+org_1f9f665fe0a3,1,1,1,El Banco Financial Corporation
+org_1fce29dde756,1,1,1,"(""Gulf Houghton"""
+org_1fd47f758c3f,1,1,1,"(collectively, the ""White Hat Parties"")"
+org_1fd5aa052194,1,1,1,"OVIONE and INTERSECT are each sometimes referred to herein as a ""Party"" and together as the ""Parties."""
+org_1fdec852609c,1,1,1,STAAR SURGICAL AG
+org_1ffef40430d5,1,1,1,"(""Logan's"""
+org_201ac379c2fc,1,1,1,IMPCO Technologies Inc.
+org_204c3590cf97,1,1,1,MobileVision Communications Ltd.
+org_20703d4d5521,1,1,1,"Transaction Applications Group, Inc."
+org_2083c3daf54d,1,1,1,MG Capital Management Ltd.
+org_20903155e87e,1,1,1,Petro data Management Services Limited.
+org_20d5cb52cee7,1,1,1,JingWei HengTong Technology
+org_2110f493e208,1,1,1,"SCULPTOR MANAGEMENT, INC."
+org_2118acc6112c,1,1,1,VGrab Asia Ltd.
+org_2157db6d182d,1,1,1,SRP
+org_2175dd14c6fb,1,1,1,BookingEntertainment.com
+org_2194d6eb5e1c,1,1,1,"MetLife, Inc."
+org_21bd015e3675,1,1,1,Allied
+org_221fb81b9860,1,1,1,PSiTech Corporation
+org_225a5a1ba704,1,1,1,HOCHSCHILD MINING HOLDINGS LIMITED
+org_2297db360d17,1,1,1,Prolong
+org_22b4c6d3c754,1,1,1,NCC ESCROW INTERNATIONAL LIMITED
+org_22b9ac45b72a,1,1,1,Slovenske Telecomunicatie s.e.
+org_22ba5e436678,1,1,1,Marketing Agent
+org_22d7d5ced0fc,1,1,1,Blackwell Science Limited
+org_22fad9cabcb9,1,1,1,"GWG Holdings, Inc."
+org_235a7d4ff4af,1,1,1,"Web site owners (hereafter, ""Affiliates"")"
+org_23a119473904,1,1,1,"Zogenix and Distributor may be referred to individually as a ""Party"" and collectively as the ""Parties""."
+org_23a1f74bc589,1,1,1,Athlete
+org_23e21f310533,1,1,1,"HPS MEZZANINE PARTNERS II, LLC"
+org_23ef1c26b3b8,1,1,1,BLOOM ENERGY CORPORATION
+org_2422531e8db4,1,1,1,MMT
+org_24522fe056c3,1,1,1,SEV
+org_246713376147,1,1,1,"GAINSCO, INC."
+org_246ff8c2c806,1,1,1,mPhase
+org_2493d806edcd,1,1,1,"Hydraspin and Distributor are sometimes hereinafter referred to individually as a ""Party"" and collectively as the ""Parties."""
+org_251dff03d008,1,1,1,PRAIRIE ECI ACQUIROR LP
+org_254637f72efc,1,1,1,Loop
+org_259a680f8422,1,1,1,a subsidiary of Dynamex Inc.
+org_25b31ad37829,1,1,1,Purinix Pharmaceuticals LLC
+org_26f7733615a5,1,1,1,"GOCL Corporation Limited,"
+org_2717e112f5c9,1,1,1,"Piñon Gathering Company, LLC"
+org_274fad9127b5,1,1,1,"NeuroBo Pharmaceuticals, Inc.,"
+org_27b6b575b476,1,1,1,SHPS
+org_27c8dfbdd148,1,1,1,Dynamex
+org_27f6ac25a49a,1,1,1,"HPS MEZZANINE PARTNERS II GP, L.P."
+org_281424412f47,1,1,1,"collectively ""Zebra"""
+org_283298e9187a,1,1,1,"Cyberian Outpost, Inc."
+org_2881f7c0e449,1,1,1,City of Fort Stockton
+org_28886a1b51e2,1,1,1,U.S. registered broker-dealer affiliate of the Agen
+org_28ca14d389ca,1,1,1,Shelby J. Butterfield
+org_28d5ae561250,1,1,1,"Imprimis Pharmaceuticals, Inc."
+org_28e944940d5a,1,1,1,Power2Ship
+org_28fefab22894,1,1,1,"ADMA BioManufacturing, LLC"
+org_290fa6f16af4,1,1,1,LECLANCHÉ S.A.
+org_2948bdb2f839,1,1,1,Emerald Health Sciences Inc.
+org_295fbf1765e3,1,1,1,Onelink Cable Network Limited
+org_2971bd9d7019,1,1,1,"Mortgage Logic.com, Inc."
+org_29728c5ebafc,1,1,1,"Chunghwa Telecom Co., Ltd.,"
+org_297f793a8d62,1,1,1,Marshall & Ilsley Corporation
+org_2995ff81d719,1,1,1,EFS
+org_299d93c8ee1f,1,1,1,"doing business as Network Associates, Inc.,"
+org_29cc6f07cd4d,1,1,1,Advantage Telecommunications Ltd.
+org_2a1073a6e67f,1,1,1,TAG
+org_2a11d13f33d1,1,1,1,SIEMENS AKTIENGESELLSCHAFT
+org_2adf2019ebe2,1,1,1,NCC
+org_2af4222df83d,1,1,1,"MERCK SERONO SA, COINSINS, SWITZERLAND, AN AFFILIATE OF MERCK KGAA, DARMSTADT, GERMANY"
+org_2b15285ad523,1,1,1,Photronics DNP Photomask Corporation
+org_2b4b2eadf7b2,1,1,1,Calm
+org_2b5c959e78e2,1,1,1,National City Bank of Kentucky
+org_2b89021659f9,1,1,1,Joseph Theismann
+org_2b9afb4e786e,1,1,1,ExxonMobil Research and Engineering Company
+org_2bf51caaf93f,1,1,1,"Mitchell's Web Advance, PLC"
+org_2c1b702277eb,1,1,1,SFJ
+org_2c228010ee2b,1,1,1,Forty Niners SC
+org_2c6a341c4369,1,1,1,Datec
+org_2c6b11be70bd,1,1,1,EIT
+org_2d2fe9afa883,1,1,1,"TWK Holdings, LLC"
+org_2d73acb3d427,1,1,1,"Papa John's International, Inc."
+org_2deb0b601fbc,1,1,1,"The Deerskin Companies, Inc."
+org_2df202eb3de9,1,1,1,"the ""Event"""
+org_2dfe54539f49,1,1,1,XSPA
+org_2e161f54f294,1,1,1,i3 ICS
+org_2e508400d2db,1,1,1,MG Capital
+org_2e6c7bcae06a,1,1,1,UTK
+org_2eb61b0549ac,1,1,1,Kokusai Denshin Denwa Americas Inc.
+org_2eb8b8eca57b,1,1,1,ADMA
+org_2ecba589fe4b,1,1,1,BIRCH FIRST GLOBAL INVESTMENTS INC.
+org_2ef08482d35e,1,1,1,RSL Communications Limited
+org_2f49e5abbbe9,1,1,1,Acquiror
+org_2f4cdd3b31b9,1,1,1,China Telecom
+org_2f4f128e97dc,1,1,1,Theismann
+org_2f90ad2895a5,1,1,1,MKOS
+org_2facf57ab9e2,1,1,1,Subcontractor
+org_3009be769fb8,1,1,1,Network
+org_300a39fe6f23,1,1,1,HONEYWELL INTERNATIONAL INC.
+org_300ef743c020,1,1,1,Sabco
+org_30103c30ae0d,1,1,1,Boxlot
+org_3017627cdf57,1,1,1,"Universal Access, Inc."
+org_3027b4b5bd34,1,1,1,WPP 2005 LIMITED
+org_3053c358111e,1,1,1,Telesur
+org_306646331c9e,1,1,1,Videsh Sanchar Nigam Limited
+org_309058342761,1,1,1,"Rocky Mountain Chocolate Factory, Inc."
+org_30abedda94d4,1,1,1,Detto Technologies
+org_30df23076f20,1,1,1,"Affinity Group, Inc."
+org_30e363d3e8c5,1,1,1,Siemens
+org_30f82610073a,1,1,1,STAR Telecommunications Inc.
+org_30fa7947c421,1,1,1,"the ""Repairer""or ""ATR"","
+org_311171ebdccf,1,1,1,"Shipper and Carrier may be referred to individually as a ""Party,"" or collectively as the ""Parties."""
+org_311aae88fbed,1,1,1,"The Licensor and the Licensee are sometimes referred to herein separately as a ""party"" and collectively as the ""parties."""
+org_313e49476a68,1,1,1,"Revolution Medicines, Inc."
+org_3165740e4114,1,1,1,F. Hoffmann-La Roche Ltd
+org_31ab2876b546,1,1,1,"AVIONS DE TRANSPORT REGIONAL, G.I.E"
+org_31bceac4d431,1,1,1,"SightLife Surgical, Inc."
+org_32000e140c9e,1,1,1,NAI
+org_3209127df7bc,1,1,1,PPG Shanghai
+org_320dc91667d8,1,1,1,United Technologies Corporation
+org_323266736e5e,1,1,1,BP AMERICA PRODUCTION COMPANY
+org_3234008f5e1f,1,1,1,"formerly known as Tradeum, Inc. which d/b/a VerticalNet Solutions"
+org_323e6270a49d,1,1,1,Service Recipient
+org_32548c424241,1,1,1,NeuroBo
+org_32b3f2e189c7,1,1,1,Golfers Incorporated
+org_32ccfa590070,1,1,1,mPhase Technologies Inc.
+org_3319dbe11338,1,1,1,"the ""Issuer"""
+org_337a5cbf221c,1,1,1,STARTEC GLOBAL COMMUNICATIONS CORPORATION
+org_339601c10781,1,1,1,MBE
+org_339a1eac565d,1,1,1,MLX
+org_33da1d450d15,1,1,1,"collectively, ""MusclePharm"" or the ""Company"""
+org_33e857825044,1,1,1,T&L
+org_33f5f6df10d3,1,1,1,"Kiddo, Inc."
+org_3404f5bfc0a6,1,1,1,"Driven Deliveries, Inc."
+org_34309ba1efb3,1,1,1,Tripath
+org_344c53c5d03c,1,1,1,"China Online Housing (Hong Kong) Co., Ltd."
+org_34ad61ad5d48,1,1,1,Alan Crane
+org_34c53936f5e8,1,1,1,"HARVEST SMALL CAP PARTNERS MASTER, LTD"
+org_34c8c3b9f054,1,1,1,"In this Agreement, Party A, Party B and Party C individually a ""Party"", collectively the ""Parties""."
+org_34d259f05757,1,1,1,NTT Com Asia Ltd.
+org_34dde30401aa,1,1,1,"Legacy Marketing Group, Inc."
+org_350663be7644,1,1,1,DNP
+org_351a71489178,1,1,1,SMBC Nikko Securities Inc.
+org_3529d4db7038,1,1,1,"Xiamen American Japan Photronics Mask Co., Ltd."
+org_35394d1260e6,1,1,1,CYPRUS TELECOMMUNICATIONS AUTHORITY
+org_353be33d132f,1,1,1,"NETWORK  1 FINANCIAL, INC."
+org_35766cc19f21,1,1,1,Ability Computer & Software Industries Ltd
+org_35f0318e3e11,1,1,1,"TELCOSTAR PTE, LTD."
+org_3661ae217831,1,1,1,Dong-A
+org_366e1fabd3ee,1,1,1,"EMERALD HEALTH NATURALS, INC."
+org_3685f52d3172,1,1,1,Wireless Links Inc
+org_3695a7c0e2df,1,1,1,"Antares and AMAG are sometimes referred to herein individually as a ""Party"" and collectively as the ""Parties""."
+org_36ef09eb8f8b,1,1,1,ESSI
+org_3707a9e499c2,1,1,1,PHOENIX LIFE INSURANCE COMPANY
+org_373926b05729,1,1,1,"WYZZ and Nexstar are sometimes referred to herein individually as a ""Party"" and collectively as the ""Parties""."
+org_374eebfb2bae,1,1,1,Blackwell
+org_3772d7183268,1,1,1,Business Affiliate
+org_377590b85225,1,1,1,Xplore
+org_3794e3fed598,1,1,1,PEPCO
+org_381000eb5d36,1,1,1,SOLANA PETROLEUM EXPLORATION  COLOMBIA LIMITED
+org_3818e842b568,1,1,1,"CUTANEA and Ferrer taken together hereinafter are referred to as ""PARTIES""."
+org_384480d5e377,1,1,1,Cable & Wireless Global Network Organisation Limited
+org_38ae01d373f9,1,1,1,NTT Worldwide Network Corporation
+org_38e35e66dbb6,1,1,1,"Vyera Pharmaceuticals, LLC"
+org_38fe2b6a8dff,1,1,1,"The above-named entities are sometimes referred to in this Agreement (as defined herein) each as a ""Party"" and collectively as the ""Parties."""
+org_39031bf4617f,1,1,1,"MAGELLAN TERMINALS HOLDINGS, L.P."
+org_392691b84303,1,1,1,MPL
+org_399a46177e6d,1,1,1,FIIOC
+org_39cbdc7965ca,1,1,1,National Processing Company
+org_3a0dd9324484,1,1,1,"Collectible Concepts Group, Inc."
+org_3a17fcb2d3f0,1,1,1,"System Associates, Inc."
+org_3a1eb36fd8ed,1,1,1,"""Client,"" which shall include  affiliates controlling, controlled by or under common control with Playboy.com, Inc."
+org_3a3010700a07,1,1,1,WPD Pharmaceuticals
+org_3a999e174391,1,1,1,"IXC Communications, Inc."
+org_3ab2fef92c7c,1,1,1,AbbVie
+org_3ad08cba441c,1,1,1,"BOSCH TECHNOLOGIES, LLC"
+org_3add30223e9b,1,1,1,FUSION Pharmaceuticals Inc.
+org_3b0070e508e5,1,1,1,"HPIL ET and GINARES (hereafter the ""Party"" or collectively the ""Partie"
+org_3b407cb895b3,1,1,1,"Manufacturer and Customer may be referred to herein individually as a ""Party"" or collectively as the ""Parties""."
+org_3b73dbd3506c,1,1,1,"""PARTY"" shall mean each of T&L and Igene"
+org_3b9fd5b17a63,1,1,1,PRAIRIE NON-ECI ACQUIROR LP
+org_3ba1fba4207e,1,1,1,Challenge Bioproducts Corporation Ltd.
+org_3bad5012ca93,1,1,1,Ginkgo
+org_3bdf0d7de028,1,1,1,"""we,"" ""us,"" the ""Company,"" or ""The Joint Corp."""
+org_3bf2caae0c3a,1,1,1,"Giggles N' Hugs, Inc."
+org_3c281aebeb37,1,1,1,Galacticomm
+org_3c28c3f0f394,1,1,1,Domini Advisor Trust
+org_3c570e6f6571,1,1,1,THE BANKERS BANK
+org_3c63272a00aa,1,1,1,"collectively and together with their respective successors and assigns, the ""Lenders"""
+org_3d1a2257dc0f,1,1,1,Elephant Talk Communication Holding AG
+org_3d571d8ce8e7,1,1,1,"LIQUIDMETAL TECHNOLOGIES, INC."
+org_3d66906e03d0,1,1,1,"CURO RECEIVABLES FINANCE II, LLC"
+org_3d69c3f6a8dc,1,1,1,"each of Loop and Joint Venture Company is a ""Party""; together they are the ""Parties"""
+org_3d8033399961,1,1,1,REIT
+org_3ddcb9fd51a2,1,1,1,Todos Medical Ltd.
+org_3de7b329471b,1,1,1,"Each of Vivint Solar and Vivint may also be referred to herein individually as a ""Party"", and collectively as the ""Parties""."
+org_3e2809ae9089,1,1,1,TDA
+org_3ee643c330a3,1,1,1,"VIVINT, INC."
+org_3f64d7f3b068,1,1,1,on behalf of Wells Fargo Mortgage Backed Securities 2006-6 Trust
+org_3f730820f212,1,1,1,"Phoenix Performance, LLC"
+org_3f861d0c87fc,1,1,1,BICYCLETX LIMITED
+org_3ff3f21f0735,1,1,1,Guaranty
+org_4006a46560ce,1,1,1,"Digicorp, Inc."
+org_401d56cc1576,1,1,1,Rubio's Fresh Mexican Grill
+org_4038349f9274,1,1,1,"New Mountain Capital, L.L.C."
+org_407174c6bdf7,1,1,1,"Wells Fargo Bank, N.A"
+org_40747cff2590,1,1,1,"(Collectively ""Distributor')"
+org_408a4483bf2b,1,1,1,PEEK Investments LLC
+org_409a7b4580bc,1,1,1,Shi Farms
+org_40b0adf17585,1,1,1,"Solutions  Media,  Inc.,  dba SpinRecords.com"
+org_40d61db418f2,1,1,1,"""Domini"" or the ""Sponsor"""
+org_40e19398456f,1,1,1,ENTERPRISE TRANSPORTATION COMPANY
+org_40e7d813bd43,1,1,1,Brokers National Life Assurance Company
+org_4102b7c87b16,1,1,1,ISA
+org_41309a3aadfa,1,1,1,i-on
+org_41468d280383,1,1,1,PACTIV LLC
+org_416bc755b022,1,1,1,Alliance Mutual Holding Company
+org_4194d1706ed1,1,1,1,Administrator
+org_41fbe3a88bf8,1,1,1,Healthcare Distribution Specialists LLC
+org_421d09fdf4c2,1,1,1,Nationwide
+org_426037f22736,1,1,1,JSC Karakudukmunay
+org_4274562279a0,1,1,1,"Skype Communications, S.A."
+org_42789a980291,1,1,1,"Pivotal Self Service Tech, Inc."
+org_42906236a549,1,1,1,World Energy Solutions
+org_42b46003121c,1,1,1,"THE VÄRDE FUND XII UGP, LLC"
+org_42eb425df014,1,1,1,Party C
+org_4361860ee637,1,1,1,VIATEL
+org_4395ac60f191,1,1,1,"Valence Technology, Inc."
+org_43a47df6d20b,1,1,1,CUTANEA
+org_43cb86598d71,1,1,1,Telekom Malaysia Berhad (128740-P)
+org_43e9d77b2369,1,1,1,INTEGRITY INCORPORATED
+org_442a341b6a07,1,1,1,Tate & Lyle PLC
+org_444185625bb4,1,1,1,COMWARE TECHNICAL SERVICES
+org_445dc301ebe8,1,1,1,GOLD RESOURCE CORPORATION
+org_44698586fc5c,1,1,1,The Blackstone Group Inc.
+org_446f5c5b00ce,1,1,1,"Immunomedics, Inc."
+org_4485bebb7b57,1,1,1,"Marathon Partners LUX Fund, L.P."
+org_44b7b4b48229,1,1,1,"SutroVax and Sutro may be referred to herein by name or individually, as a ""Party"" and collectively, as the ""Parties."""
+org_44ef21a5f45a,1,1,1,"(each, an ""Investor"" and collectively, the ""Investors"" or, with their respective affiliates and associates, the ""Investor Group""),"
+org_452f09229470,1,1,1,Miltenyi
+org_4530a13cf2e1,1,1,1,SUNTRON CORPORATION
+org_456451580a48,1,1,1,PARCELWAY COURIER SYSTEMS CANADA LTD.
+org_45a5c62241ee,1,1,1,Tickets
+org_45d7f8c4715e,1,1,1,Charterer
+org_460b1bbb90eb,1,1,1,NMS COMMUNICATIONS CORP.
+org_462442148eea,1,1,1,Rubicon Software Group plc
+org_46263e1a2bc8,1,1,1,StarHub Pte Ltd
+org_466f2b9cca6c,1,1,1,"'MINDA', which terms shall unless repugnant to the subject or context mean and include his heirs, executors, administrators or successors and permitted assigns"
+org_46a38886ff5b,1,1,1,LOUISVILLE GAS AND ELECTRIC COMPANY
+org_46ed06fecfd7,1,1,1,"""we"" or ""us"""
+org_4710b6d90573,1,1,1,Glam is
+org_4740ae6347b0,1,1,1,Co-Host
+org_475e2a2fdf7d,1,1,1,Fleet Laboratories Limited
+org_4780c43f8dcb,1,1,1,INTERSECT
+org_4797353b134a,1,1,1,"e.l.f. Beauty, Inc."
+org_479a91a3bdbc,1,1,1,Astellas Pharma Inc.
+org_479b36e277ea,1,1,1,"(""Zynga Ireland,"" and together with Zynga US and their respective Affiliates, ""Zynga"")."
+org_47c617b20ec3,1,1,1,"Bluerock Residential Growth REIT, Inc."
+org_48505f336aac,1,1,1,"AB Wately, Inc."
+org_48681919f053,1,1,1,"A3 DEVELOPMENT GROUP, LLC"
+org_48de1e36c6bb,1,1,1,"Owner and Operator are referred to individually herein as a ""Party"" and collectively herein as the ""Parties"""
+org_4974ffb74ecb,1,1,1,WGT
+org_49bc70ed1149,1,1,1,"FIDELITY INVESTMENTS INSTITUTIONAL OPERATIONS COMPANY, INC."
+org_49be98ad8571,1,1,1,"(""you,"" ""Franchise Owner,"" or ""Franchisee"
+org_4a3643d441ba,1,1,1,"Immunotolerance, Inc."
+org_4a3feba42f24,1,1,1,EKR
+org_4a52a513f7bf,1,1,1,Otkritie Investments Cyprus Limited
+org_4a9a6958903d,1,1,1,"Kiromic, Inc"
+org_4abd51117b52,1,1,1,"MiddleBrook Pharmaceuticals, Inc."
+org_4ace96781d6c,1,1,1,Imprimis
+org_4b10d2bb9949,1,1,1,"Sekisui Diagnostics, LLC and its Affiliates"
+org_4b1e34b42dda,1,1,1,"Virtual Item Processing Systems, Inc."
+org_4b20e3d10379,1,1,1,"Medalist Diversified REIT, Inc."
+org_4b518bbb4039,1,1,1,Sagebrush
+org_4b759d27f4ff,1,1,1,DCL
+org_4bce2fefdd1a,1,1,1,VendingData Corporation
+org_4bd526a5ae03,1,1,1,"Ono Pharmaceutical Co., Ltd."
+org_4bef7f71a8ed,1,1,1,"collectively with GA, the ""Agent"""
+org_4c1caeceb519,1,1,1,"Dong-A ST Co., Ltd.,"
+org_4cf65c680c01,1,1,1,Integrity Short Term Government Fund
+org_4d214372a972,1,1,1,Baoding Fengfan Group Limited Liability Company
+org_4d3e5fb35b6f,1,1,1,Swisscom North America Inc.
+org_4d4ac6c8290c,1,1,1,ConAgra Foods Canada Inc.
+org_4d5b66094362,1,1,1,LEADER
+org_4d8babde0cf5,1,1,1,AF Mutual Holding Company
+org_4dabdf6b478c,1,1,1,"Clarus IV GP, L.P."
+org_4dd1c1346f63,1,1,1,UNIFORM INVESTCO LP
+org_4e1a95c1ba24,1,1,1,APOLLO INSURANCE SOLUTIONS GROUP LP
+org_4e40f67163f1,1,1,1,The Boxlot Company
+org_4ea5ee68fea0,1,1,1,Gateway
+org_4eaa5decfc87,1,1,1,"""Moelis General Partner"", and together with Moelis Holdings, the ""Moelis Entities"""
+org_4f0d88d48cf5,1,1,1,"""Nikko"" and together with SMBC, ""SMBC/Nikko"""
+org_4f1c8fc68242,1,1,1,ACSI
+org_4f2b6e9db35d,1,1,1,Horst Entertainment Inc
+org_4f4538c8d8aa,1,1,1,Joint Venture Company
+org_4f5c07270dce,1,1,1,"INTERSECT ENT, Inc."
+org_4f6f25daf717,1,1,1,"""Licensee"" / ""Eurofarma"""
+org_4f8235941d06,1,1,1,"""you"" or the ""Franchisee"""
+org_4fdbfcd28c55,1,1,1,Andy North
+org_4ff23c750149,1,1,1,"i3 Integrative Creative Solutions, LLC"
+org_50523f559755,1,1,1,"Hydraspin USA, Inc."
+org_5077841ff006,1,1,1,Skype
+org_507913eb54b8,1,1,1,"Payment Data  Systems,  Inc."
+org_508bc0412d80,1,1,1,Marathon Partners
+org_5099564be84b,1,1,1,Sicap Ltd
+org_50a1f20eee10,1,1,1,Korea Telecom
+org_50b86f06a16e,1,1,1,Vyera
+org_516ebda51706,1,1,1,"Sykes HealthPlan Services, Inc."
+org_519a738e4b95,1,1,1,HDS
+org_51a653d8d105,1,1,1,"We and you may collectively be referred to as the ""Parties."""
+org_51dde1a85c53,1,1,1,Nice Systems Ltd.
+org_51f569aed5fa,1,1,1,an individual
+org_5202c9c1d0d0,1,1,1,ANR PIPELINE COMPANY
+org_52071cd164fd,1,1,1,Accuray
+org_522bb0beb3cb,1,1,1,"Advantus Capital  Management, Inc."
+org_52899f9f4e66,1,1,1,"APOLLO PRINCIPAL HOLDINGS III GP, LTD."
+org_52bc44a08304,1,1,1,Rostelecom
+org_52f83754d1f9,1,1,1,Principal Life Insurance Company
+org_532f011ec89f,1,1,1,Dolphin
+org_537465292805,1,1,1,"Beijing Tuniu Technology Co., Ltd."
+org_537a08ff86c1,1,1,1,"Potomac Fund Management, Inc."
+org_538ece7e8db0,1,1,1,ZYNGA INC.
+org_53e329151ace,1,1,1,"""Licensor"" / ""NLS"""
+org_53f14f192578,1,1,1,"ARCA CAPITAL MANAGEMENT, LLC"
+org_53f9688b4e6d,1,1,1,Dassault Systemes
+org_53f9a24e3661,1,1,1,SINA Leju
+org_542487c3bf99,1,1,1,Cherry Hill
+org_5455fdc11d25,1,1,1,AJR
+org_5473b44421e2,1,1,1,"CCA Industries, Inc."
+org_54c0d35903dd,1,1,1,"Hanover Direct, Inc."
+org_54c851b0e5ed,1,1,1,"BISYS Group, Inc."
+org_55264fcdf293,1,1,1,Sutro
+org_5549da2c0025,1,1,1,HPIL ET
+org_555dd0eb6ffb,1,1,1,Gianluca Rotino
+org_5567372d35e1,1,1,1,CHT
+org_558a48d1666b,1,1,1,"FMM and iVillage may be referred to generically as a ""Party"", or collectively as ""Parties""."
+org_55b5e11f81eb,1,1,1,"Spôk Holdings, Inc."
+org_55dbb9f6af9d,1,1,1,FMM
+org_55f1dd626d4b,1,1,1,SIC
+org_55fafa646c77,1,1,1,CSA
+org_5686d868c1f2,1,1,1,"NVOS and HGF may be referred to herein collectively as the ""Parties"" and separately as a ""Party."""
+org_568d22f26797,1,1,1,Cable & Wireless HKT international Limited
+org_56a14cd7f020,1,1,1,"Holiday RV Superstores, Inc."
+org_56df218018f3,1,1,1,"ENERGY XXI GULF COAST, INC."
+org_56eaadc8ffcb,1,1,1,Morgan Stanley Direct Lending Fund
+org_56fada96ccfd,1,1,1,Ultragenyx Pharmaceutical Inc
+org_5724d2534aae,1,1,1,"in such capacity and together with its successors and assigns in such capacity, the ""Agent"""
+org_572dc789a5e5,1,1,1,"Dexcel and Kitov are hereinafter jointly the ""Parties"" and individually a ""Party."""
+org_575815d96f61,1,1,1,Phoenix Satellite Television Company Limited
+org_5761a906c4fe,1,1,1,"Stratton, Cheeseman & Walsh-Nevada, Inc."
+org_577536e57b48,1,1,1,"MIAMI DOLPHINS, LTD."
+org_5778b11ffee0,1,1,1,MMI
+org_578289a94190,1,1,1,Tribune Broadcasting Company
+org_57b124867ebd,1,1,1,Playa
+org_57e4618b3e50,1,1,1,MBRK
+org_580b4cb5c194,1,1,1,Thrivent Financial for Lutherans
+org_58572807a124,1,1,1,PRAIRIE VCOC ACQUIROR LP
+org_585def3bbb78,1,1,1,"Subcontractor and Manufacturer may also be referred to herein individually as ""Party"" or collectively as the ""Parties""."
+org_5866abd47093,1,1,1,AVIONS DE TRANSPORT REGIONAL
+org_587d392b6c76,1,1,1,SONY
+org_58c1997c27ae,1,1,1,TWK
+org_58cf99ae005f,1,1,1,ToyoWest Management Inc.
+org_5910e7d3c843,1,1,1,"iPayment, Inc."
+org_59997a67c490,1,1,1,"West Pharmaceutical Services, Inc."
+org_59c1de0763e8,1,1,1,Honeywell
+org_5a023ded1489,1,1,1,Oxbow
+org_5a4f77d09a9b,1,1,1,Telnet
+org_5a59d0d4138a,1,1,1,"Hyatt and Playa are each referred to as a ""Party"" and collectively as the ""Parties."""
+org_5a5e9e9a00c2,1,1,1,"R-Tech Ueno, Ltd."
+org_5a8a847e4092,1,1,1,"Tripath Technology, Inc."
+org_5a8bed328c60,1,1,1,"Network Associates, Inc."
+org_5a8c05882322,1,1,1,"Intellisense Solutions, Inc."
+org_5b2a897f4e43,1,1,1,"Inde Living Holdings, Inc."
+org_5b5caa3eee9c,1,1,1,"On2 Technologies, Inc."
+org_5b9bf5306f2c,1,1,1,"Sorrent, Inc."
+org_5ba7ef91d72f,1,1,1,Rogers Cable Communications Inc.
+org_5bb5696096e6,1,1,1,GLAXO GROUP LIMITED
+org_5bc7f11d02f5,1,1,1,Exact Sciences Corporation
+org_5bcc145e3973,1,1,1,695014 B.C. Ltd. dba Galaxy Telecom
+org_5bdf279cf905,1,1,1,"RSL COM PrimeCall, Inc."
+org_5be9080f62f6,1,1,1,Bunker One
+org_5bf082dd1e70,1,1,1,Grantor
+org_5c108edc28db,1,1,1,"About.com, Inc."
+org_5c4590b75139,1,1,1,RevMed
+org_5c4c2e0a4238,1,1,1,AMAG
+org_5c5e3df7334a,1,1,1,Howmedica Osteonics Corp.
+org_5c6ea6a0e495,1,1,1,Link Plus Corporation
+org_5cb29c3ee210,1,1,1,WORLDWIDE STRATEGIES
+org_5ceb2d2d1ed2,1,1,1,"each of the Company and the White Hat Parties, a ""Party"" to this Agreement, and collectively, the ""Parties"")"
+org_5cf43387e77c,1,1,1,Dialog Semiconductor (UK) Ltd.
+org_5cf845f7e4e5,1,1,1,Nissin
+org_5d1aae384bc1,1,1,1,"you as an ""Affiliate"""
+org_5d5ff1a5091f,1,1,1,Greater Delaware Valley Holdings
+org_5d7492318380,1,1,1,"Twin Cities Power Holdings, LLC"
+org_5d87639a3dc6,1,1,1,Stephen A. Schwarzman
+org_5db0c9812a3e,1,1,1,BKC
+org_5db507c36401,1,1,1,"EWSD 1, LLC, d/b/a/ SHI FARMS"
+org_5dbd20d4330f,1,1,1,ONCOLOGY IMPACT FUND (CAYMAN) MANAGEMENT L.P.
+org_5df3b08e0c6f,1,1,1,ORGANIC PREPARATIONS INC.
+org_5e3442d6bca1,1,1,1,PFHOF
+org_5e47c39ab118,1,1,1,Miltenyi Biotec GmbH
+org_5e542e0167a2,1,1,1,"Constellation NewEnergy, Inc."
+org_5e5b41d7646f,1,1,1,INTERMARK CAPITAL CORP.
+org_5eb2ce291c7d,1,1,1,Fleet
+org_5f2a16742c0d,1,1,1,"Oaktree Capital Management, L.P."
+org_5f2c0653c7f7,1,1,1,BLI
+org_5f3c4813eef1,1,1,1,"Tickets.com, Inc.,"
+org_5f41645c83ee,1,1,1,Bioeq
+org_5f48c97e689c,1,1,1,"Integrity Funds Distributor, LLC"
+org_5fa080675c01,1,1,1,The Quantum Group Inc.
+org_5fa0bc73a735,1,1,1,Marathon Petroleum Company LP
+org_5fb40f297a31,1,1,1,COMWARE
+org_5fc90ab33578,1,1,1,"USA, Inc."
+org_5fcb54a61e62,1,1,1,"Hyde Park Bancorp, MHC"
+org_5fe8c65d03fc,1,1,1,ETI
+org_602c42b76325,1,1,1,LMG
+org_607e05efb337,1,1,1,"Calm.com, Inc.,"
+org_608116505c21,1,1,1,WCC
+org_609330f18344,1,1,1,"(""TELKOM"")"
+org_60c93cd8fac0,1,1,1,AVDU
+org_60d95a268f3d,1,1,1,MEDICA S.p.A.
+org_60ed064a6bbb,1,1,1,Ludmila Smolyansky
+org_6124fe11ee20,1,1,1,"Cable & Wireless, Inc."
+org_612e39f7fa4e,1,1,1,"GA Retail, Inc."
+org_6146bfdfebfa,1,1,1,Boehringer Ingelheim International GmbH
+org_61914cb0bb2b,1,1,1,WestRock Company
+org_61a2a9b45500,1,1,1,AURA  SYSTEMS INC.
+org_61a307945282,1,1,1,Otis Worldwide Corporation
+org_6236e10e0b54,1,1,1,VISUALANT INCORPORATED
+org_62380b77e7bb,1,1,1,ACM
+org_624325818699,1,1,1,WASTE2ENERGY GROUP HOLDINGS PLC
+org_627e9b98286c,1,1,1,"who wish to make use of the additional service provided by element 5 (hereafter, ""Affiliate Management"""
+org_6285f506a21a,1,1,1,Midstream Fuel Service LLC
+org_628bd858ee92,1,1,1,"HERTZ INVESTMENT GROUP, LLC"
+org_628ed9c0c4c0,1,1,1,"Global Technologies, Ltd"
+org_62ba19e4a960,1,1,1,"Pizza Fusion Holding, Inc."
+org_62c807088756,1,1,1,RGA Capital Trust I
+org_634949c24c24,1,1,1,France Telecom
+org_63811734580e,1,1,1,WLI
+org_6417655b9a6d,1,1,1,Qualigen
+org_646141a110bf,1,1,1,WPD
+org_6466cc3ffdc4,1,1,1,INSTITUTE OF GRASSLAND AND ENVIRONMENTAL RESEARCH
+org_648f8b6dbe94,1,1,1,"Global Music International, Inc. d/b/a Independent Music Network"
+org_64a6a017f5d6,1,1,1,"Lifeway Foods, Inc."
+org_64ccec5280c5,1,1,1,"THAYER EQUITY INVESTORS IV, L.P."
+org_64d4a3c0e934,1,1,1,"Xencor and Aimmune are sometimes referred to herein individually as a ""Party"" and collectively as the ""Parties""."
+org_652fab652d2b,1,1,1,"EDGE Communications Solutions, LLC"
+org_655dc5a89da7,1,1,1,"Gulf South Medical Supply, Inc."
+org_655df411bc06,1,1,1,"the ""Fund"""
+org_65614e54456e,1,1,1,"(""STW"")"
+org_6579f03bc3d5,1,1,1,Tribute Pharmaceuticals Inc.
+org_658061ef1ed5,1,1,1,edge2net Inc.
+org_659d350cad43,1,1,1,"each of the Company, on the one hand, and the Marathon Parties, on the other hand, a ""Party"" to this Agreement, and collectively, the ""Parties"""
+org_660f5656e3e8,1,1,1,Integra
+org_6627835f988e,1,1,1,Smith
+org_666288685cef,1,1,1,BIP HOLDINGS MANAGER L.L.C.
+org_66cfe6a857ca,1,1,1,MTI TECHNOLOGY CORPORATION
+org_66d9041e2ff8,1,1,1,"""Customer"" or ""you"""
+org_66dceda38c7d,1,1,1,"MEDICAL MANAGER, MIDWEST, INC."
+org_66e189c0705a,1,1,1,"EL POLLO LOCO, INC."
+org_66fd6688c2ab,1,1,1,FMI
+org_670a5ea7b969,1,1,1,TOM WATSON
+org_6756550b9b2f,1,1,1,Marathon Pipe Line LLC
+org_67612afcfa92,1,1,1,ATR
+org_676cb75018ed,1,1,1,Zebra
+org_6787ab497a48,1,1,1,"""Rio Royal"", and together with MG Capital and Percy Rockdale, the ""MG Capital Parties"""
+org_67ab551e70c8,1,1,1,Mellon Investor Services LLC
+org_67c45772f704,1,1,1,DeltaThree
+org_67e1e23dc0b4,1,1,1,"the ""Trust"""
+org_67f5a87e60cf,1,1,1,"MD Anderson and Adaptimmune each a ""Party"" and collectively the ""Parties"""
+org_68684cc04931,1,1,1,Carrier Global Corporation
+org_68a3b02d143b,1,1,1,FOOTBALL NORTHWEST LLC
+org_68d3ff4b0ff6,1,1,1,TPC
+org_6927c77c5419,1,1,1,"Mr. Zheng Qing, Mr. Gu Xianwin and Ms. Chen Weijie"
+org_692d91ada210,1,1,1,Delteq Pte Ltd
+org_692ffa9a8be9,1,1,1,"Florida Chemical Company, LLC"
+org_693eaa19de21,1,1,1,"THE VÄRDE SKYWAY MASTER FUND, L.P."
+org_694018943365,1,1,1,DIALOG
+org_69968dc5f501,1,1,1,"XpresSpa Group, Inc."
+org_69b55307cf22,1,1,1,"Taiwan Fixed Network Co., Ltd. Preparatory Office"
+org_69ba80148c3e,1,1,1,"Legacy Education Alliance Holdings, Inc."
+org_69d41313de16,1,1,1,PDMS
+org_69d92e13e9db,1,1,1,(Licensor and Licensee each a ʺPartyʺ collectively the ʺPartiesʺ)
+org_69fb3fee8585,1,1,1,"VirtualScopics, Inc."
+org_6a0c0bc45534,1,1,1,Auriemma
+org_6a32955ac9b8,1,1,1,THI
+org_6a7697a52cb1,1,1,1,NEXSTAR
+org_6aa558676bde,1,1,1,"collectively, the ""Marathon Parties"""
+org_6aba4c7a94e2,1,1,1,Shun Li De Commerce & Trading Ltd
+org_6b25fe447377,1,1,1,"CNS and WPD are sometimes referred to herein individually as a ""Party"" and collectively as the ""Parties."""
+org_6b3bdf492f13,1,1,1,PT Indosat (Persero) Tbk
+org_6b5063facf63,1,1,1,XACCT
+org_6beb399b4462,1,1,1,"NUANCE COMMUNICATIONS, INC."
+org_6bf85ac12ad3,1,1,1,Lloyds Register FNMA
+org_6c00ebb4c05e,1,1,1,Bruce Jenner
+org_6c04ec6d188e,1,1,1,Diplomat Direct Marketing Corporation
+org_6c464a4b6483,1,1,1,"Coherus BioSciences, Inc."
+org_6c69a0550f17,1,1,1,ENTERPRISE PRODUCTS OPERATING L.P.
+org_6c77e5a650a6,1,1,1,CTI International Limited
+org_6c79a2f23257,1,1,1,Tigrent Learning UK Limited
+org_6c7e106fd5ee,1,1,1,"EKR THERAPEUTICS, INC."
+org_6c83486202c1,1,1,1,"the ""Subsidiary,"" and collectively with Water Now, ""Hydraspin"")"
+org_6d26077721b5,1,1,1,Bellicum
+org_6d7c0eb42085,1,1,1,Aura
+org_6d851ded9e3e,1,1,1,CCGI
+org_6d8c70caabeb,1,1,1,"Each of the MG Capital Parties and the Company are referred to herein as a ""Party"" and collectively, as the ""Parties."""
+org_6d97442077a8,1,1,1,IMNTV
+org_6df23ccc3ac2,1,1,1,Boyd
+org_6e285c9d3a96,1,1,1,BSP
+org_6e8fd358332f,1,1,1,Allscripts
+org_6eabdc710dba,1,1,1,"Playa Hotels & Resorts, B.V."
+org_6eb2020d9168,1,1,1,DAIRY CREST LIMITED
+org_6ebbee776172,1,1,1,"APOLLO HYBRID VALUE ADVISORS, L.P."
+org_6f012394d192,1,1,1,"Snap Technologies, Inc."
+org_6f22db367a9e,1,1,1,DANIEL KŘETÍNSKÝ
+org_6f49db684666,1,1,1,Operating Company
+org_6f87f1b04935,1,1,1,"Stryker and Conformis are collectively referred to herein as the ""Parties"" and   individually as a ""Party."""
+org_6fa9052a8f60,1,1,1,WPT
+org_700238ab36b8,1,1,1,Energis Communications Limited
+org_70159b7ce6ab,1,1,1,"Virtuoso Surgical, Inc."
+org_701622b799ff,1,1,1,Swisscom Ltd
+org_705a5b8342ef,1,1,1,"""Buyer"" or ""PNC"""
+org_7076a9b233b8,1,1,1,eGain
+org_707e264e27bf,1,1,1,"At Home Corporation (""Excite@Home"" or ""Excite"")"
+org_70aef5e21d03,1,1,1,"VETERAN TECHNOLOGY GROUP, LLC"
+org_70daeff57960,1,1,1,U.S. BANK NATIONAL ASSOCIATION
+org_70ff9084a53b,1,1,1,"Kingdom Connect, Inc."
+org_7104643e2348,1,1,1,"SpinCo and Parent may be individually referred to herein as a ""Party"" and collectively as the ""Parties""."
+org_71202472596a,1,1,1,PhaseBio Pharmaceuticals Inc.
+org_71295737d551,1,1,1,NTL
+org_71628efd6939,1,1,1,Sandler O'Neill
+org_71c049c92abf,1,1,1,"King Pharmaceuticals, Inc."
+org_71ca167645e9,1,1,1,"Party A and Party B shall be individually referred to as a ""Party"" and collectively as the ""Parties""."
+org_71d8d5211bf0,1,1,1,China Netcom Corporation Ltd.
+org_71eb0111d674,1,1,1,Online BVI
+org_71f566aba763,1,1,1,Barclays
+org_71f6393022f3,1,1,1,Argo Medical Technologies Ltd.
+org_7206adc1ee5a,1,1,1,Phoenix Satellite TV
+org_7230f323221e,1,1,1,"Mail                                                         ------- Boxes Etc. USA, Inc."
+org_728c3dfb306a,1,1,1,Beijing SINA
+org_72937c809891,1,1,1,"collectively, the ""ValueAct Group"", and individually a ""member"" of the ValueAct Group"
+org_72ca667b9d64,1,1,1,EHN
+org_72e773dee733,1,1,1,Quaker Chemical Corporation
+org_733b61d8e75d,1,1,1,"WOMEN.COM NETWORKS, INC."
+org_73c6af93eaae,1,1,1,LBIO
+org_73f18f2dda48,1,1,1,Dolphin Industries Limited
+org_73fae3047739,1,1,1,DR. GAETANO MORELLO N.D. INC.
+org_73ff9cdeea0c,1,1,1,Rare Element Resources Ltd.
+org_7430eed73c3c,1,1,1,eGain Communications Corporation
+org_749fbe8ea35a,1,1,1,The University of Iowa
+org_75678715dd39,1,1,1,"Edible Arrangements, LLC"
+org_758e0651266e,1,1,1,TWENTIETH CENTURY FOX LICENSING & MERCHANDISING
+org_759686a4b42e,1,1,1,"""OICL"" and together with its Affiliates, ""Otkritie"""
+org_75c632861edd,1,1,1,"Janssen Biotech, Inc."
+org_75d46848365e,1,1,1,"Duckwall-Alco Stores, Inc."
+org_75db4da4bfd9,1,1,1,"Document Security Systems, Inc."
+org_75e38c7a44ce,1,1,1,Party B (Carrier): Tonglu Tongze Logistics Ltd.
+org_7646f1bc113d,1,1,1,"NMF Senior Loan Fund I, Inc."
+org_765c280cd3fd,1,1,1,SOFTWARE.NET CORPORATION
+org_767adc44cd94,1,1,1,"Heritage and Premier are each referred to herein as a ""Party"" and collectively as the ""Parties""."
+org_7687cda3f4d4,1,1,1,"Yorkville Advisors GP, LLC"
+org_76f9df77e8af,1,1,1,Partnership
+org_76fad6d0eeb7,1,1,1,"SUNTRON GCO, L.P."
+org_77237e1936ae,1,1,1,"Beijing Tianying Jiuzhou Network Technology Co., Ltd."
+org_7728717d9967,1,1,1,"Indorama Loop Technologies, LLC"
+org_774113f725e8,1,1,1,ARGO
+org_774f8aa25bc2,1,1,1,eDiets
+org_77774df66812,1,1,1,"Skype, Online BVI and the Company may be referred to individually as ""Party"" and collectively as ""Parties."" Skype, Online BVI, the Company, Skype Holding and Tom Holding may be referred to individually as ""party to this Agreement"" and collectively as ""parties to this Agreement."""
+org_7799e51458c8,1,1,1,XXXXXXXXXXXXXXXXXXXXX
+org_77aac675a05e,1,1,1,United National Bancorp
+org_77b334f7a8fa,1,1,1,"Aimmune Therapeutics, Inc."
+org_77b34a09b6db,1,1,1,ECOPETROL
+org_77b88a128962,1,1,1,Philippine Long Distance Telephone Company
+org_78242caade0d,1,1,1,GARMAN
+org_78a87cbc9139,1,1,1,Yaskawa Electric Corporation
+org_78cbb59e4114,1,1,1,"International Direct Response, Inc."
+org_78cfec46e878,1,1,1,W2E
+org_78d9528d8d8b,1,1,1,"FibroGen, Inc."
+org_791858c64f31,1,1,1,Homewood Suites Franchise LLC
+org_794eb0c96c28,1,1,1,Women.com
+org_799f52d9dbd6,1,1,1,Barclays Capital Inc.
+org_79a967539c55,1,1,1,TENNESSEE GAS PIPELINE COMPANY
+org_79af215d4efb,1,1,1,"THE VÄRDE FUND XII (MASTER), L.P."
+org_79ec89c21693,1,1,1,HealthGate Data Corp.
+org_7abca00e3100,1,1,1,GINARES GROUP AG
+org_7ac3fd7673af,1,1,1,"THE VÄRDE FUND XII G.P., L.P."
+org_7aca44a09eac,1,1,1,MCI International Telecommunications. Inc.
+org_7ad6291c2786,1,1,1,United National Bank
+org_7af1e698f18b,1,1,1,"individually and collectively the Joint Venture Participants ""JVP"""
+org_7af842a7f258,1,1,1,MMMW
+org_7b4eb69542b1,1,1,1,ScanSource Brazil
+org_7b65134dc29d,1,1,1,Associated Natural Gas Company
+org_7b9e1911297c,1,1,1,"HERTZ SYSTEM, INC."
+org_7bcbd623e91c,1,1,1,PSS Merger Corp.
+org_7bd9ca7a7561,1,1,1,Programmer
+org_7be2d141ead7,1,1,1,Sekisui
+org_7bf1aeb4585a,1,1,1,JSC NOC KazakhOil
+org_7bf1e2f483e8,1,1,1,Stephen Marley
+org_7bfe18b9833f,1,1,1,Licensee THE HENRY FILM AND ENTERTAINMENT CORPORATION
+org_7c22cf80df0b,1,1,1,Turk Telekomunikasyon A.S.
+org_7c2dde8ac69e,1,1,1,ATHENE ANNUITY & LIFE ASSURANCE COMPANY
+org_7c5c7d49ff93,1,1,1,Detto
+org_7c7be1b1672b,1,1,1,a.k.a. Beyond.com
+org_7c838a710075,1,1,1,OXBOW CARBON & MINERALS LLC
+org_7cb84d9f1377,1,1,1,GENO AURIEMMA
+org_7cefbaea0642,1,1,1,Lloyds
+org_7d0b28c6007c,1,1,1,"(the ""Company"" or ""RCP"")"
+org_7d438d7b79bc,1,1,1,"ALEX JOB RACING, INC."
+org_7d6520cf9daf,1,1,1,"Anixa and OntoChem are referred to herein individually as a ""Party"" and collectively as the ""Parties."""
+org_7e97ff3e2414,1,1,1,HOC
+org_7eb7aa466e22,1,1,1,"""Agent"" or ""you"""
+org_7ec5ca6deb70,1,1,1,"collectively with Agent, ""Purchaser"""
+org_7f0be6c7e814,1,1,1,VERIZON OWNER TRUST 2020-A
+org_7f225adfa066,1,1,1,XINHUA FINANCIAL NETWORK LIMITED
+org_7f2b623b8ee4,1,1,1,"Zhongshan Nissin Industry Co., Ltd."
+org_7f3d5226822f,1,1,1,"PaperExchange.com, LLC"
+org_7f6c2d1f0003,1,1,1,Chang Chen- Bin Architects Office
+org_7f79d706b2b1,1,1,1,Flotek
+org_7f8f807bd383,1,1,1,"(""COFS"")"
+org_7f9f049248c3,1,1,1,"SUNTRON-KANSAS, INC."
+org_7fa22afd0784,1,1,1,SAGEM S.A.
+org_800d59ee68e8,1,1,1,Maimon
+org_801f06b81ff3,1,1,1,Nanophase Technologies Corporation
+org_8053c43e7dd7,1,1,1,the Reseller named above
+org_806820f2d82e,1,1,1,BIA GP L.P.
+org_8078a7cbc66c,1,1,1,"the ""Sponsor"""
+org_80ebd18af242,1,1,1,Upjohn Inc.
+org_80f1678e80f1,1,1,1,"Papa John's Marketing Fund, Inc"
+org_80fc54cf4b7f,1,1,1,BARAK I.T.C
+org_81451f87d852,1,1,1,CC-Pharming
+org_815955868402,1,1,1,Tele Danmark A/S
+org_81bd0ab8777f,1,1,1,Lifeway
+org_81d08e638df4,1,1,1,PLAN_B MEDIA AG
+org_81eb6bc2d19f,1,1,1,Dova
+org_81f839a4a17c,1,1,1,Idan Maimon
+org_822174c0b2ea,1,1,1,"SMBC, Nikko, Moelis Holdings and Moelis General Partner are each referred to herein as a ""party"" and collectively referred to as the ""parties"
+org_827a50bcdb99,1,1,1,CNS
+org_82944eb3eacd,1,1,1,"""You"" and ""your"" refers to the Franchisee."
+org_82997d1d68ba,1,1,1,"Hyatt Franchising Latin America, L.L.C."
+org_82aeb6da6399,1,1,1,Slinger Bag Inc.
+org_82e33dae0703,1,1,1,"Bach of the parties hereto agree that all of their covenants, agreements and obligations hereunder shall extend to and be binding upon and may be enforced against any and  all of their respective subsidiaries and other Affiliates, as well as against the parties themselves,  as the case may be, and that the names of Glamis and Western Copper will herein be deemed to  refer collectively to Glamis and all of its subsidiaries and other Affiliates and to Western Copper  and all of its subsidiaries and other Affiliates, respectively."
+org_82e7d64d309c,1,1,1,"CytoDyn and Vyera are sometimes referred to herein individually as a ""Party"" and collectively as the ""Parties."""
+org_83472365225a,1,1,1,"""Gulf International"")"
+org_837d1d70229b,1,1,1,"NETWORKS ASSOCIATES, INC."
+org_837f51c74497,1,1,1,"""Repairer'"
+org_83b704e05f52,1,1,1,"551 FX IB Associates, LLC"
+org_83e2c3f8e9f1,1,1,1,"Solar Power, Inc."
+org_83e372a1eef1,1,1,1,The  party  specified  as  the  Franchisee on SCHEDULE 1 attached                hereto
+org_83f0df3e676c,1,1,1,USA Managed Care Organization
+org_8463dbd4ca56,1,1,1,Hellenic Telecommunications Organisation S.A.
+org_847a5edbfe3b,1,1,1,(ShenZhen)
+org_8481f8debbc8,1,1,1,"Beike Internet Security Technology Co., Ltd."
+org_84836bec095e,1,1,1,On2
+org_8503288804d4,1,1,1,"Hereinafter individually referred to as the ""Party"" or collectively as the ""Parties"", as the context requires."
+org_8514697e0444,1,1,1,"'MIL', which terms shall unless repugnant to the subject or context mean and include its successors and permitted assigns"
+org_8535e86c8118,1,1,1,LEO
+org_85ad3f36a48c,1,1,1,Oak Ridge
+org_85e8d8c99d24,1,1,1,"HYDRON TECHNOLOGIES, INC."
+org_863623a27e2f,1,1,1,Trust Advisors
+org_863761f3ee6e,1,1,1,UBS AG
+org_86c82c037651,1,1,1,Manakoa Services Corporation
+org_86e74b677b9b,1,1,1,Aucta
+org_86ff4af94d4c,1,1,1,Sub-Advisor
+org_871c783f3b5d,1,1,1,ExxonMobil Chemical Company
+org_872bbc521485,1,1,1,"CURRENT ELECTRONICS, INC."
+org_875219179fb9,1,1,1,NLS-1 Pharma AG
+org_87be9a4329cb,1,1,1,N2K Inc.
+org_87e31e75d022,1,1,1,NPC
+org_8804e8dda510,1,1,1,"""SPI,"" and, together with the Company and Acquiror, collectively, the ""Parties"""
+org_887fc1a31472,1,1,1,EHS
+org_88b7df114a67,1,1,1,Clear Capital
+org_88d15ae48f30,1,1,1,"Cisco Systems, Inc. or its subsidiary licensing the Software instead of Cisco Systems, Inc. (""Cisco""),"
+org_88fd1ab10dac,1,1,1,"Schedule A
+
+Members of ValueAct Group
+
+VA Partners I, LLC
+
+ValueAct Capital Master Fund, L.P.
+
+ValueAct Capital Management, L.P.
+
+ValueAct Capital Management, LLC
+
+ValueAct Holdings, L.P.
+
+ValueAct Holdings GP, LLC
+
+Gregory P. Spivy"
+org_89252b05c825,1,1,1,"Keefe, Bruyette & Woods, Inc."
+org_8931bba7e06a,1,1,1,C.M. OLIVER & COMPANY LIMITED
+org_89df6cdc53b8,1,1,1,Vayyar Imaging Ltd.
+org_8a335ab65f34,1,1,1,"iShip.com, Inc."
+org_8a48f63b821f,1,1,1,deep systems
+org_8ad24b289f1c,1,1,1,"Neoforma.com, Inc."
+org_8af41d8725df,1,1,1,MICOA
+org_8b8517d8bdb2,1,1,1,"'IMPCO', which terms shall unless repugnant to the subject or context mean and include its successors and permitted assigns"
+org_8bb4a65eb604,1,1,1,"Bluerock Residential Holdings, L.P."
+org_8bcb10f2746a,1,1,1,Princor Financial Services Corporation
+org_8bf4450b5571,1,1,1,BVTK
+org_8d32885b3b3e,1,1,1,"Each of Depomed and King is referred to herein individually as a ""party"" and collectively as the ""parties."""
+org_8d3aa1a6f227,1,1,1,APOLLO
+org_8d6e95de26d3,1,1,1,COOL TECH
+org_8d806ca32ee0,1,1,1,"HERTZ GROUP REALTY TRUST, INC."
+org_8dca2c6a3888,1,1,1,ARCONIC INC.
+org_8defd550400d,1,1,1,"THE VÄRDE FUND VI-A, L.P."
+org_8e429e75314d,1,1,1,Lender
+org_8e6d0a866a68,1,1,1,European Micro
+org_8e9fe7b68198,1,1,1,"VERSO BACKHAUL SOLUTIONS, INC."
+org_8eaca30140ad,1,1,1,"HC2 Holdings, Inc."
+org_8eb1bc4d45a9,1,1,1,"(collectively ""Broker Dealer"")"
+org_8eed78ddc2aa,1,1,1,BNY Mellon Shareowner Services
+org_8f08cc51d18e,1,1,1,Gregory P. Spivy
+org_8f211ec8ce20,1,1,1,Freeze Tag Inc.
+org_8f3c56908f47,1,1,1,SPI
+org_8f8cbb7dcf46,1,1,1,PNG
+org_8f9602aa161e,1,1,1,Rogers
+org_8fa78148b702,1,1,1,"Co-Diagnostics, Inc."
+org_8fbda8bac657,1,1,1,"(collectively with the Lead Agent, the ""Agents"" and each individually an ""Agent"")"
+org_8fd084d416fc,1,1,1,"MAILBOXES ETC. USA, INC."
+org_8fdc3122a952,1,1,1,BISYS
+org_8ff9347017b6,1,1,1,"""Network Affiliate"" and with  NCM, each a ""Party"" and collectively, the ""Parties"""
+org_900785268588,1,1,1,Theravance Biopharma UK Limited
+org_9030f35e3247,1,1,1,"Babcock & Wilcox Enterprises, Inc."
+org_90a02c369cf5,1,1,1,Valeant
+org_90bdd78ee6ba,1,1,1,HEALTHCARE CAPITAL CORP.
+org_90ef977f6d3f,1,1,1,"Vericel and MediWound may each be referred to herein individually as a ""Party"" and collectively as the ""Parties."""
+org_911212e602a0,1,1,1,Leader Act Ltd
+org_911dc50e2054,1,1,1,UDC
+org_91417e97eb74,1,1,1,"Both Microgenics and Achaogen are referred to herein individually as a ""Party"" and collectively as the ""Parties."""
+org_914f4102bdec,1,1,1,TKCI
+org_9151770ee65e,1,1,1,Layer 2 Communications Group Ltd.
+org_91553b19aeb9,1,1,1,GUARANTY BANK
+org_9180172b7266,1,1,1,Sagebrush partners
+org_91e277fb4a44,1,1,1,KDD Corporation
+org_91f128369b1c,1,1,1,Dynamic Hearing
+org_91fe7136cbea,1,1,1,Prolong Super Lubricants
+org_9205ecf07bb9,1,1,1,Trust's Advantus Money Market Fund
+org_9210dc4432d7,1,1,1,"""Supplier"" and, collectively with Customer, the ""Parties"", and each, a ""Party"
+org_92176d94fb03,1,1,1,"""Servicing Agent,"" """
+org_9266cfe7e953,1,1,1,"Ginkgo and BLI may each be referred to herein as a ""Party"" or, collectively, as the ""Parties."""
+org_931b681c1f6c,1,1,1,"Global One Communications Network, Inc."
+org_935d2f04f5bc,1,1,1,Athens Bancshares Corporation
+org_93a011ef5c06,1,1,1,"The Bon-Ton Stores, Inc."
+org_93b559b404b0,1,1,1,"Dazzle Interactive Network Technologies Co., Ltd"
+org_9413cf2e481c,1,1,1,Blockchain Administrator
+org_9435c86f3d93,1,1,1,SCIEN
+org_945b269dc514,1,1,1,Nuance
+org_948278737ada,1,1,1,Lucid Inc.
+org_9484306dbfc3,1,1,1,"ACSI and Company are sometimes referred to collectively herein as the ""Parties"" and individually as a ""Party."""
+org_948af32d2d81,1,1,1,Valeant Pharmaceuticals North America LLC
+org_948bb3e55703,1,1,1,"Fox and Licensee are collectively referred to as the ""parties"" and each individually as a ""party."""
+org_94c8fd4ddc2e,1,1,1,ATHENE HOLDING LTD.
+org_94e0bc2d0b9f,1,1,1,d/b/a Time Life Music
+org_950885c21d1a,1,1,1,"B C Marketing Concepts Inc., dba Full Sail Brewing Company"
+org_961281ce5eac,1,1,1,Audible Inc.
+org_96284975c00d,1,1,1,a/k/a New China Media Limited
+org_965a07b2dafc,1,1,1,"each individually referred to as ""Party"" and together as ""Parties""."
+org_967008544e3f,1,1,1,"BRG Manager, LLC"
+org_9670ea678c0c,1,1,1,GALEN (CHEMICALS) LIMITED
+org_9798f9b47662,1,1,1,ACCURAY INCORPORATED
+org_97dfc65f7428,1,1,1,VAL
+org_97e2eb4bae39,1,1,1,Maxis International Sdn. Bhd
+org_9824fc68db65,1,1,1,Ultragenyx
+org_9828a45527d6,1,1,1,SCANSOURCE DE MEXICO S. DE R.L. DE C.V.
+org_98390a830f8d,1,1,1,EP INVESTMENT S.À R.L.
+org_98e844b93d19,1,1,1,_______________________ and its duly licensed insurance affiliates indicated on the signature page of this   Agreement
+org_99d2c62a5cb7,1,1,1,"Bayan Telecommunications, Inc."
+org_9a269e868f61,1,1,1,ChipMOS TECHNOLOGIES INC.
+org_9a4c192dd263,1,1,1,"RMF Empire, Inc. DBA West Coast Customs"
+org_9a69971f1db2,1,1,1,Depositor
+org_9a8626e9e72d,1,1,1,"e-centives, Inc., (""Application Provider"" or ""e-centives"")"
+org_9ace027892db,1,1,1,SIGA
+org_9ad23ebf2efd,1,1,1,Morgan Stanley Investment Management Inc.
+org_9ae91cf5afc0,1,1,1,"DoctorDirectory.com, Inc"
+org_9b51eb20d167,1,1,1,"Motorola Solutions, Inc."
+org_9b5225bb6674,1,1,1,Wells Fargo Mortgage Backed Securities 2006-6 Trust
+org_9b7040370ecb,1,1,1,Carrier 1 AG
+org_9b85d858e2f3,1,1,1,the individual or legal entity identified on the cover page
+org_9b876823b1fe,1,1,1,"CURO MANAGEMENT, LLC"
+org_9b8e6b4f65fa,1,1,1,Prudential Bank
+org_9bae2850f74d,1,1,1,"Didi Chuxing Technology Co., Ltd."
+org_9bd9dd67e25a,1,1,1,"""Omega"" or ""Operator"""
+org_9bee70898bf6,1,1,1,Zebra Technologies do Brasil - Comércio de Produtos de Informåtica Ltda.
+org_9c618237a049,1,1,1,Onse Telecom Corporation
+org_9c6748f0f8db,1,1,1,Nissin Kogyo Holdings
+org_9c6ca0fef923,1,1,1,"MERIDIAN MEDICAL TECHNOLOGIES, INC."
+org_9c773c8ec38c,1,1,1,IXNET Limited
+org_9c7b7a5c7e7a,1,1,1,Blackstone Group Management L.L.C.
+org_9c8dcbf016d2,1,1,1,Bioeq IP AG
+org_9d36adbc5189,1,1,1,"AP OMAHA ADVISORS, LLC"
+org_9d44b649c5e2,1,1,1,Sanofi
+org_9d4ed4e4e579,1,1,1,"Movado Group, Inc."
+org_9da71f216e3d,1,1,1,Federal MHC
+org_9db7872dba6b,1,1,1,"HOFV and/or PFHOF, on the one hand, and Constellation, on the other hand, are referred to herein as a ""Party"" and, collectively, as the ""Parties""."
+org_9ddee7ef9558,1,1,1,"Amazon.com Commerce Services, Inc."
+org_9ded5da33661,1,1,1,2TheMart
+org_9df4a05b354e,1,1,1,"(Developer and Client are individually referred to herein as a Party, and collectively as the Parties"
+org_9e0885c8294d,1,1,1,TPH
+org_9e657f6b8c96,1,1,1,Telstra Global Networks Limited
+org_9e9c62ea666a,1,1,1,"Hyde Park Bancorp, Inc."
+org_9ebf9b5978e6,1,1,1,Fitness
+org_9ee30c133c03,1,1,1,"Williams Communications, Inc.,"
+org_9f035e04fb73,1,1,1,"Jacksonville Jaguars, LLC"
+org_9f119fc1c753,1,1,1,CARBOGEN AMCIS AG
+org_9f23d674fcb5,1,1,1,"Gulf Oil International Limited,"
+org_9f2c04fe1e3d,1,1,1,"Solar Tax Partners 1, LLC"
+org_9f7411175a19,1,1,1,SPARKLING
+org_9fedcf6d2746,1,1,1,Tadeo
+org_9ff83ff7b95f,1,1,1,Com Tech International Corporation
+org_a00b8b56f22a,1,1,1,"both referred to jointly as the ""Parties"" and each individually as a ""Party""."
+org_a02080d34190,1,1,1,f/s/o Dwyane Wade
+org_a02fe627f51b,1,1,1,PHL VARIABLE INSURANCE COMPANY
+org_a05799f51113,1,1,1,PRIMEEVERGY CORPORATION
+org_a08c4c7408aa,1,1,1,"Hartford Life Insurance Co., Inc."
+org_a0a649f34569,1,1,1,"Ferrer Internacional, S.A."
+org_a0c0681ed2ff,1,1,1,"""we,"" ""us"" and ""our"" refers to Pizza Fusion Holding, Inc., the franchisor"
+org_a0e7d70bf604,1,1,1,SFG Financial Corp
+org_a138030cfb6b,1,1,1,"DIAMOND STATE GENERATION PARTNERS, LLC"
+org_a1465f41c5a6,1,1,1,"Delta Beta Advisors, LP"
+org_a1644b2e296c,1,1,1,Beijing CC-Pharming Ltd.
+org_a1672c06f6e3,1,1,1,"Telef6nica de Espana, S.A."
+org_a16f3b7703b1,1,1,1,Stock Purchase Contract Agent
+org_a1aafad5abe6,1,1,1,"Magenta and Bachem may be referred to individually as a ""Party"" or collectively as the ""Parties."""
+org_a1cb100f57e9,1,1,1,EDGE
+org_a21e2ec2564b,1,1,1,T&B
+org_a21e50cb12f3,1,1,1,SILICON SMELTERS << Pty >> Ltd
+org_a276466c12de,1,1,1,UNION DENTAL CORP.
+org_a29f62e7f43b,1,1,1,ALFA AESAR
+org_a2b6d48aa4bb,1,1,1,"Owner and Service Provider are sometimes hereinafter referred to individually as a ""Party"" and collectively as  the ""Parties."
+org_a32076fa93b3,1,1,1,Dr. George D. Green
+org_a32bf0f78987,1,1,1,"COMPANHIA PORTUGUESA RADIO MARCONI, SA."
+org_a33ba161ede2,1,1,1,ESTABLISHMENT
+org_a3f7f8cdf419,1,1,1,PageMaster Corporation
+org_a4262c0475d9,1,1,1,"(COMPANY and CONTENT PROVIDER are hereinafter sometimes collectively referred to as the ""Parties"")."
+org_a4262e1c9bcb,1,1,1,About
+org_a45a58655f0a,1,1,1,PHOENIX EQUITY PLANNING CORPORATION
+org_a4b4408580c4,1,1,1,Cellco
+org_a4b7e59ad71e,1,1,1,SCULPTOR MASTER FUND LTD
+org_a4bd1d3a69aa,1,1,1,AZUL
+org_a4d8f4db2aba,1,1,1,Ford Motor Media
+org_a513c25e2836,1,1,1,"Qualigen, Inc. and its Affiliates"
+org_a538a88e58b4,1,1,1,EuroTel
+org_a555a7e25925,1,1,1,Janssen
+org_a5719957c90e,1,1,1,Oaktree Capital Management (International) Limited
+org_a57fbb8e99b0,1,1,1,"Logan's Roadhouse, Inc.,"
+org_a5d1b50829c8,1,1,1,"Concert Global Network Services, Ltd."
+org_a5d940a2a97e,1,1,1,Lead Agent
+org_a5fc4b2a3a7b,1,1,1,SHBV
+org_a5ff8e4b3045,1,1,1,Munksgaard
+org_a610d462f92b,1,1,1,"Marine MP, LLC"
+org_a620cd39ce70,1,1,1,"SandRidge Midstream, Inc."
+org_a62b4474ca03,1,1,1,"on behalf of itself and in the interest of the ExxonMobil affiliates listed on Attachment B (each an ""ExxonMobil Selling Affiliate"" or ""EMCC/A"" or collectively, ""ExxonMobil Selling Affiliates""),"
+org_a6556e4852e2,1,1,1,our
+org_a66e680c96c2,1,1,1,"Sibannac, Inc."
+org_a685ed0091eb,1,1,1,"HOF Village Media Group, LLC"
+org_a68e394cebb8,1,1,1,"THE VÄRDE SKYWAY FUND UGP, LLC"
+org_a6938fcd8809,1,1,1,"OneAmerica Securities, Inc."
+org_a69b55435a89,1,1,1,Berkshire
+org_a6d7d61a7020,1,1,1,Trust Advisors to the Seller Trusts
+org_a70575571eb4,1,1,1,XFN
+org_a76bc04bd03a,1,1,1,"Each of Customer and Kubient may be referred to herein individually as a ""Party"" and collectively as the ""Parties""."
+org_a7711bf19214,1,1,1,Dynamic Hearing Pty Ltd
+org_a7a1cf4c1c9d,1,1,1,"Each Party or any of its Affiliates providing services hereunder shall be a ""Provider,"" and each Party or any of its Affiliates receiving services hereunder shall be a ""Recipient."""
+org_a7ca7314064f,1,1,1,GLAMIS GOLD LTD.
+org_a80da8bc8d05,1,1,1,"Xinyu Xinwei New Energy Co., Ltd."
+org_a8101bbb57c8,1,1,1,HSI
+org_a83ddf062d80,1,1,1,"The Naked Brands Group, Inc."
+org_a868237b76a1,1,1,1,"MOSSIMO, INC."
+org_a88f504a91ea,1,1,1,Medica
+org_a891e0793248,1,1,1,INTERNATIONAL FAST FOOD POLSKA SP ZO.0
+org_a89cce3d65b5,1,1,1,Emirates Telecommunications Corporation - ETISALAT
+org_a8be13a54e59,1,1,1,"""Cano"
+org_a8bf37545a47,1,1,1,PLIC
+org_a8dc1322b1ee,1,1,1,INVESTORS CAPITAL CORPORATION
+org_a908607e0f38,1,1,1,OY FINNET International AB
+org_a9892add108f,1,1,1,"Party A (Shipper): ZTO Express Co., Ltd."
+org_a98e9fe60c1c,1,1,1,ATHENE LIFE RE LTD.
+org_a99828f723dc,1,1,1,d/b/a ALFA AESAR
+org_a9b51a76c313,1,1,1,Tom Holding
+org_aa15a6c99ed6,1,1,1,Electric City Corp.
+org_aa75fa1dd9f0,1,1,1,HotApp International Ltd.
+org_aaa8e13b7f0a,1,1,1,SEV GROUP LIMITED
+org_aac7e5ded606,1,1,1,"Establishment Labs, S.A"
+org_ab440ddf5c45,1,1,1,"(NCM, YGP and TWK shall be individually and collectively referred to as ""CONTENT PROVIDER"")"
+org_ab7de5b5c80d,1,1,1,"Sanofi and RevMed are referred to in this Agreement individually as a ""Party"" and collectively as the ""Parties."""
+org_aba57b9fea41,1,1,1,Sonera Ltd.
+org_abe5b5f7c280,1,1,1,"MJ Syndicated, Inc."
+org_abe80998530d,1,1,1,"Bioamber and Cargill shall be referred to individually as ""Party"" and collectively as ""Parties"""
+org_abf647d0f320,1,1,1,Cool Technologies Inc..
+org_ac08734add8b,1,1,1,HOVIONE
+org_ac3eabbcc6bd,1,1,1,"collectively, Lender, Endorser, and Fitness are referred to as the ""AS Parties"""
+org_ac42fdfdb7f2,1,1,1,CREMER OLEO GmbH & Co KG
+org_ac50324b7c53,1,1,1,SHBV (HONG KONG) LTD
+org_ac692ed94246,1,1,1,"PJMF and PJI are, individually and collectively, ""PAPA JOHN'S"""
+org_ac781450fb35,1,1,1,Mid­Tier
+org_ac8216211f2a,1,1,1,Xplore Technologies Corporation of America
+org_ac889c5f9ab4,1,1,1,Zebra Brazil
+org_ac96106de8ec,1,1,1,"each of which may be referred to in the singular as a ""Party"" or in the plural as the ""Parties."""
+org_ac991a4dca25,1,1,1,Anixa
+org_ad06012ab8cd,1,1,1,Smaaash Entertainment Private Limited
+org_ad16d2fa9d80,1,1,1,"Hereinafter individually referred to as the ""Party"" or collectively as the ""Parties"""
+org_ad5da644c029,1,1,1,"FTE Networks, Inc."
+org_ad5ef87f15f1,1,1,1,Morgan Stanley & Co. Incorporated
+org_ad8ff0952823,1,1,1,TeleBermuda International Limited
+org_ad9c83e06beb,1,1,1,Transoceanic Communications Incorporated
+org_adba6c0ec8a8,1,1,1,University
+org_adc0c196a1ec,1,1,1,"(""PFHOF"" and, together with HOFV, the ""HOF Entities"""
+org_add1b70f83b9,1,1,1,"Each of GWG and the Trust Advisors may be referred to herein as a ""Party"" and collectively as the ""Parties."""
+org_add40c4044ef,1,1,1,Moelis & Company Holdings GP LLC
+org_add6f558365c,1,1,1,Diplomat Ambassador Eyewear Group
+org_ade8872c97f7,1,1,1,"""Licensee"" and together with Licensor, the ""Parties""),"
+org_ae1d6618a00b,1,1,1,CORAL GOLD RESOURCES LTD.
+org_ae4ef6e5e555,1,1,1,ETON
+org_ae6dd3603518,1,1,1,"Each shall be referred to as a ""Party"" and collectively as the ""Parties."""
+org_aedf35af21f0,1,1,1,iBio Inc.
+org_aef083957512,1,1,1,HCI
+org_af0c148388f2,1,1,1,Tel-Online Limited
+org_af1f6985a3a2,1,1,1,MOLIPHARMA S.R.L.
+org_af554e7a0a3f,1,1,1,Aizu Fujitsu Semiconductor Limited
+org_afac12c32bfd,1,1,1,Airspan Networks Incorporated
+org_afc5ed403543,1,1,1,"Empirical Ventures, Inc."
+org_afe1da27f8c0,1,1,1,Fulucai Productions Ltd.
+org_afe40593378d,1,1,1,"Each of Photronics and DNP is hereinafter referred to as a ""Shareholder"" and collectively as the ""Shareholders"", each of the Shareholders and PDMC is hereinafter referred to as a ""Supplier"" and collectively as the ""Suppliers"", and each of the Suppliers and the Company is hereinafter referred to as a ""Party"" and collectively as the ""Parties."""
+org_b006252adede,1,1,1,"Magenta Therapeutics, Inc."
+org_b011d888111d,1,1,1,NETTAXI
+org_b012a22ff86d,1,1,1,BERKSHIRE BANK
+org_b033d34bc22c,1,1,1,MCI International Inc.
+org_b04153a9b8fb,1,1,1,AGAPE ATP INTERNATIONAL HOLDING LIMITED
+org_b04d4ba81cec,1,1,1,Arnold Schwarzenegger
+org_b07057b891fa,1,1,1,VITALIBIS INC
+org_b0733e36951a,1,1,1,PVSS
+org_b088bed66695,1,1,1,Nationwide Fund Management LLC
+org_b0b122d0ca6d,1,1,1,PUROLATOR COURIER LTD.
+org_b0c49fc1058d,1,1,1,"Boxing County Chengli Gas Supply Co., Ltd."
+org_b0c7ef4c6d9e,1,1,1,"theglobe.com, Inc."
+org_b0d739ff82c0,1,1,1,ScanSource Mexico
+org_b0dea9c184f7,1,1,1,E-Path FX
+org_b0e16bf4f0cf,1,1,1,Deutsche Telekom AG
+org_b10408b57fa5,1,1,1,"ScanSource Brazil Distribuidora de Technologias, Ltda."
+org_b10d776cd254,1,1,1,Fruit of Life Productions LLC
+org_b127c846bd28,1,1,1,B & C General Warehouse Corporation LLC
+org_b13bd0c159de,1,1,1,Uniquest Corporation
+org_b14d0e666632,1,1,1,"Aucta Pharmaceuticals, Inc."
+org_b164e858631b,1,1,1,"GARMAN ROUTING SYSTEMS, INC."
+org_b16d4456bd19,1,1,1,"PPD Development, LP"
+org_b1d4f49c0669,1,1,1,SMBC
+org_b1dac61cf329,1,1,1,"BESTEV MANAGEMENT, LLC"
+org_b1e05a134357,1,1,1,"MEZZANINE PARTNERS II, L.P."
+org_b1f4f992c1e1,1,1,1,Alamogordo Federal Savings and Loan Association
+org_b22f7f92a805,1,1,1,"BellSouth International, Inc."
+org_b2355180cb13,1,1,1,FreeCook
+org_b23a8af57c6c,1,1,1,"OMEGA REFINING, LLC"
+org_b2595afc411d,1,1,1,Array BioPharma Inc.
+org_b264c99d1377,1,1,1,T-Mobile Netherlands B.V.
+org_b2aa28b5fbd2,1,1,1,Platinum Partners Value Arbitrage Fund L.P.
+org_b2eb97f189f9,1,1,1,ZYNGA GAME IRELAND LIMITED
+org_b34a89e87382,1,1,1,"Gulf Houghton Lubricants Ltd.,"
+org_b35bc7e200e4,1,1,1,"MEDIALINX INTERACTIVE, L.P."
+org_b38fc1ab750b,1,1,1,"Hereinafter, Transporter and Customer may sometimes be referred to collectively as the ""Parties"" and individually as a ""Party"
+org_b3a887f5335a,1,1,1,"BOSCH INTERNATIONAL, LLC"
+org_b3a8972f5053,1,1,1,SCULPTOR CAPITAL LP
+org_b3b1fc931d23,1,1,1,"APOLLO HYBRID VALUE CAPITAL MANAGEMENT, LLC"
+org_b3c69bd2af7d,1,1,1,"together with PHLVIC and PLIC,  the ""PHL Parties"""
+org_b3d0b18e0164,1,1,1,"the ""Bank"""
+org_b3d7fb579407,1,1,1,ENTRUST TECHNOLOGIES INC.
+org_b4001c8b921a,1,1,1,GNG Networks. Inc.
+org_b45628f079de,1,1,1,PPG Paints Trading (Shanghai) Co Ltd
+org_b459c97218a5,1,1,1,"NETTAXI Online Communities, Inc."
+org_b471520764d5,1,1,1,"if you are a partnership, corporation, or limited liability company, your ""Principal Owners"""
+org_b4c47c098e8f,1,1,1,"PURCHASER  and SONY are referred to individually as a ""Party"" and collectively as the ""Parties""."
+org_b4db6bc3ae69,1,1,1,Tate & Lyle Fermentation Products Ltd.
+org_b5109fe798ae,1,1,1,VerticalNet Enterprises LLC
+org_b5546e171969,1,1,1,Emerald Health Nutraceuticals Inc.
+org_b5715e654017,1,1,1,"(hereinafter referred to collectively as the ""Parties"" and individually as a ""Party"")."
+org_b5bf46d0d78b,1,1,1,Licensor: PACIFICAP ENTERTAINMENT
+org_b5c23555d531,1,1,1,"RadialSpark, LLC"
+org_b61b973f1398,1,1,1,Deutsche Bank Securities Inc.
+org_b620b7716796,1,1,1,Zebra Technologies Corporation
+org_b6a4caa0edf0,1,1,1,Mutual Insurance Corporation of America
+org_b6cda1553cbc,1,1,1,"the ""Consultant"""
+org_b71afd2732f5,1,1,1,"together, the ""Issuers"""
+org_b725227ce8ba,1,1,1,"element 5 GmbH, Vogelsanger Strasse 78, 50823 Cologne, Germany and its subsidiaries (together hereafter, ""element 5"")"
+org_b77becf9fdd6,1,1,1,"Dova Pharmaceuticals, Inc."
+org_b7a158e709d8,1,1,1,PC Financial Services Private Limited
+org_b7c6c1750110,1,1,1,PFS Funds
+org_b7c6d60155a5,1,1,1,Palmer Square Capital Management LLC
+org_b7cdb2da7a74,1,1,1,Trustees of the Grinberg Family Trust
+org_b81968926383,1,1,1,"Baidu Online Network Technology (Beijing) Co., Ltd."
+org_b8c1ed8fdb39,1,1,1,"""Licensee"" and together with Licensor, the ""Parties"" and each a ""Party"")"
+org_b9554d826d29,1,1,1,"CityNet Telecommunications, Inc."
+org_b96777b556e2,1,1,1,The HUANG JIA Country CLUB and Recreation Inc.
+org_b977b79a2458,1,1,1,Ono
+org_b97b3af16541,1,1,1,"TOWN OF VINTON, VIRGINIA"
+org_b9c7b2bf9bbe,1,1,1,Turpin
+org_b9e10e8a69ee,1,1,1,"hereinafter ""AIRSOPURE"" or by reference ""we"", ""us"", ""our"""
+org_b9e3c145b150,1,1,1,Investment Adviser
+org_b9ef84127073,1,1,1,XLI
+org_b9f4de064603,1,1,1,SMSA Ballinger Acquisition Corp.
+org_ba7816bf8f01,1,1,1,ABC Company
+org_bb0fcba4b1ef,1,1,1,Marathon Focus Fund L.P.
+org_bb194d12410f,1,1,1,"Veoneer US, Inc."
+org_bb4450ba2da4,1,1,1,"the ""Professional"""
+org_bb57f32ed88e,1,1,1,BC TEL
+org_bb5926851ab6,1,1,1,"Data Call Technologies, Inc."
+org_bb91ab9d1e35,1,1,1,Sprint Communications Company L.P.
+org_bbabd2118f24,1,1,1,STW Resources Holding Corp
+org_bbbbca770ef6,1,1,1,Mellon Investor Services LLC (operating with the service name BNY Mellon Shareowner Services)
+org_bbd27c717596,1,1,1,Greater Delaware Valley Savings Bank d/b/a Alliance Bank
+org_bbf31679efc1,1,1,1,"collectively, ""Merchant"""
+org_bc2a6b6e3590,1,1,1,PHILIPS MEDICAL SYSTEMS NEDERLAND B.V.
+org_bc399943ae61,1,1,1,USA MCO
+org_bc40a1faa662,1,1,1,plan_b
+org_bc4f041d00f4,1,1,1,RemainCo
+org_bc586e2f232a,1,1,1,PPD
+org_bc7907e13a90,1,1,1,doing business as Pro Football Hall of Fame
+org_bcdb655a44ce,1,1,1,ELEPHANT TALK
+org_bd046aa8e05f,1,1,1,<<enter Company Name>>
+org_bd1d46ad85d0,1,1,1,Snotarator LLC
+org_bd2013cdd83f,1,1,1,"ALPS Distributors, Inc."
+org_bd6a825314fe,1,1,1,"Securian Financial Services, Inc."
+org_bd7286fa1a1a,1,1,1,"APOLLO and ESTABLISHMENT shall hereinafter be individually referred to as a ""Party"" and collectively as the ""Parties."""
+org_bdaaa2798d08,1,1,1,"""VNE""; collectively with VNI, ""Vert"""
+org_bdbb5e7d9b40,1,1,1,"Columbia Laboratories, (Bermuda) Ltd."
+org_bdca0d15aa61,1,1,1,Sony Electronics Inc.
+org_bdf53e097d6f,1,1,1,INTERNATIONAL FAST FOOD CORPORATION
+org_be13dee9a2d1,1,1,1,"American Diabetes Association, Inc."
+org_be1b4b413b2d,1,1,1,"American Champion Media, Inc."
+org_be480d3210e5,1,1,1,"(""JANA"")"
+org_be642c1488b7,1,1,1,PDMC
+org_be8a2362b177,1,1,1,New World Telephone Limited
+org_be90d72359ae,1,1,1,Brett Haumann
+org_be9bc0d4df06,1,1,1,TruckThat LLC
+org_bf363d04ee7b,1,1,1,Paul Silas
+org_bfc2fb0efeba,1,1,1,"Jaguar Investments, Inc. and its affiliates,"
+org_bfc9d7de33c2,1,1,1,"VÄRDE CREDIT PARTNERS MASTER, L.P."
+org_bfdc72d8e6e2,1,1,1,"HSW International, Inc."
+org_c01f57d1cefd,1,1,1,"Southern Racing Promotions, Inc."
+org_c0abcadb4246,1,1,1,Robbie Fowler
+org_c0c1dbe8fb17,1,1,1,"together, Blackwell and Munksgaard shall be referred to as ""the       Publishers"""
+org_c1042959883e,1,1,1,EFTC OPERATING CORP.
+org_c1f598ad32c5,1,1,1,BLACKSTONE INFRASTRUCTURE ASSOCIATES L.P.
+org_c26e57ce338c,1,1,1,Emerald
+org_c26fc8705c4a,1,1,1,Lucent
+org_c2843de2b71b,1,1,1,BURGER KING CORPORATION
+org_c2af60d9838a,1,1,1,"on behalf of itself and the Buyer affiliates listed on Attachment C (each a ""Buyer Affiliate"" or ""West/A"" or collectively, ""Buyer Affiliates"")."
+org_c2c599488c1c,1,1,1,ATHENE ANNUITY AND LIFE COMPANY
+org_c2cb4909e237,1,1,1,"PACIRA PHARMACEUTICALS, INC."
+org_c2e190d92f9c,1,1,1,persons and entities listed on Schedule A
+org_c2e28ef6209c,1,1,1,"""Company"" or ""AZUL"","
+org_c3224b55e490,1,1,1,"Newegg and Allied are hereinafter referred to jointly as the ""Parties"" and each as a ""Party."""
+org_c3277e11a193,1,1,1,Zanotti
+org_c41b6f11e261,1,1,1,"individually as a ""Party,"" and collectively as the ""Parties."" C"
+org_c469a74ab921,1,1,1,Mr. Nirmal K. MINDA
+org_c49bce23a89e,1,1,1,"Nanjing Tuniu Technology Co., Ltd.,"
+org_c4ae84964932,1,1,1,"American Express Incentive Services, L.L.C."
+org_c4b2af4722ee,1,1,1,Agency
+org_c4c8fcf88898,1,1,1,Gateway Global Fabrication Ltd.
+org_c4d196805716,1,1,1,Ingram
+org_c509d651a6ef,1,1,1,Salesforce.org
+org_c576cc1e036c,1,1,1,BNL
+org_c5809b8248c6,1,1,1,GINARES
+org_c5972c958f39,1,1,1,Charles Webb & Company
+org_c59a0f65a540,1,1,1,"FAMOUS FIXINS, INC."
+org_c5c35c8c1761,1,1,1,Village Media Company
+org_c5d45f868ff7,1,1,1,Kitov
+org_c60a1a7dcb67,1,1,1,This agreement shall apply to said ABW and all of its subsidiaries and related companies.
+org_c6361cdf3ce1,1,1,1,"Paratek Pharmaceuticals, Inc."
+org_c6a13a77b684,1,1,1,HDI
+org_c6a1cb182384,1,1,1,"AMAG Pharmaceuticals, Inc."
+org_c7043ade76a9,1,1,1,FSL
+org_c709395e353f,1,1,1,MusclePharm Corporation
+org_c731e5cabde5,1,1,1,"JOHNSON MATTHEY CATALOG COMPANY, INC."
+org_c76c1c4c3570,1,1,1,FTE
+org_c774e3f13904,1,1,1,NTT Communications Corporation
+org_c7832ffa027f,1,1,1,IMRS OPERATIONS INC.
+org_c7941b6920e2,1,1,1,Magenta
+org_c7b87f830b27,1,1,1,Blackstone Holdings I/II GP L.L.C.
+org_c888bbf812fc,1,1,1,"YA II PN, Ltd."
+org_c88931a4631e,1,1,1,"Cano Petroleum, Inc."
+org_c8e1e94a1a20,1,1,1,"MERCK KGAA, DARMSTADT, GERMANY"
+org_c8f7ce276036,1,1,1,Todos
+org_c91c29a19519,1,1,1,China United Telecommunications Corporation
+org_c94ddd454a6d,1,1,1,AstroNutrition.com
+org_c96769627291,1,1,1,"National Football Museum, Inc., d/b/a Pro Football Hall of Fame"
+org_c9caf26c01bb,1,1,1,"Distributor, Issuer and Broker Dealer are   individually referred to as a ""Party"" and collectively as the ""Parties"""
+org_c9d8413e92af,1,1,1,"DOT COM LLC, OBA Seattle Software Developers"
+org_c9e2fda01b6a,1,1,1,Cellco Partnership d/b/a Verizon Wireless
+org_c9e6666da641,1,1,1,LKPL
+org_c9f092655190,1,1,1,"(""Dassault Systemes"") and/or certain affiliates of Dassault Systemes,"
+org_ca235ff22e9f,1,1,1,Centre for Probe Development and Commercialization
+org_ca48cc68c6e6,1,1,1,"F/K/A SKYEPHARMA, INC."
+org_ca96bbe975e2,1,1,1,GLS LLC
+org_ca9e9f37fc6e,1,1,1,SPARKLING SPRING WATER GROUP LIMITED
+org_cabcad1b461d,1,1,1,Leclanché
+org_cace93aee6eb,1,1,1,"Alliance Bancorp, Inc. of Pennsylvania"
+org_cad4834d9f6a,1,1,1,"Bosch International, LLC / XLI Technologies, Inc."
+org_cb27a9d7906f,1,1,1,"The buyer/End-User: Shenzhen LOHAS Supply Chain Management Co., Ltd."
+org_cb33c001c87d,1,1,1,Wells Fargo Bank
+org_cb3880f9113a,1,1,1,"YAII GP, LP"
+org_cb868cb2eb51,1,1,1,"Harvest Gold Farms Inc.,"
+org_cbaa7bdb89df,1,1,1,NCB
+org_cbea00e6c939,1,1,1,"Nissin Kogyo Co., Ltd."
+org_cc1790df9076,1,1,1,Telenor Global Services AS
+org_cc1eacce4c0a,1,1,1,"Nuveen Fund Advisors, LLC"
+org_cc2585df74ec,1,1,1,Club
+org_cc53444228ab,1,1,1,AT&T Mobility LLC
+org_cc54d920085c,1,1,1,"The ARC Group, Inc."
+org_cc5c50c71e92,1,1,1,Stamps.com Inc.
+org_cc63100f8424,1,1,1,MOUNT KNOWLEDGE HOLDINGS INC.
+org_cc7df55d06a8,1,1,1,"The TUBE Music Network, Inc."
+org_cce6d33d3202,1,1,1,Grantee
+org_ccec03a8f702,1,1,1,doing business  as  Pretzel  Time
+org_cd340d1a5c41,1,1,1,Professional
+org_cd4947def692,1,1,1,HealthGate
+org_cd6b5d1c2880,1,1,1,BII
+org_cd8e8b81f9b5,1,1,1,Surgical
+org_cd91b02543bb,1,1,1,"""NBZ"" and together with Nissin and Nissin Holding, the ""Nissin Parties"""
+org_cdceca5d091c,1,1,1,Signature Orthopaedics Pty Ltd
+org_cdd462f858ef,1,1,1,Hyatt
+org_cdecd7ed22ff,1,1,1,"CPM Medical Consultants, LLC"
+org_ce044ea4ba4a,1,1,1,"New Century InfoComm Ltd., Preparatory Office"
+org_ce1484f50441,1,1,1,Dolphins
+org_ce2873f49f7d,1,1,1,IGER
+org_ce40a8882fd1,1,1,1,Custodian
+org_ce4540eb5f7c,1,1,1,Glu Mobile Inc.
+org_ce6d2f2f53a3,1,1,1,"Sandler O'Neill & Partners, L.P."
+org_ce6dccd73163,1,1,1,NORTHERN TELECOM LIMITED
+org_ce71857f6166,1,1,1,Tribute Pharmaceuticals Canada Inc
+org_ce899bf00163,1,1,1,"deltathree.com, Inc. (formerly known as Delta Three, Inc.)"
+org_ce99c4e947a5,1,1,1,GALEN
+org_cea6f73d9cbf,1,1,1,The Right Solution
+org_ced8d3287eca,1,1,1,JANA Partners LLC
+org_cf1a5e774ce8,1,1,1,SIMPLY HERBAL
+org_cf452cf32168,1,1,1,NETWORK 1
+org_cf4caeccb0d7,1,1,1,URS Corporation
+org_cf4f061b63a8,1,1,1,Inventec Appliances Corporation
+org_cf6d0998a1e2,1,1,1,Global Access Ltd.
+org_cf70f24e4619,1,1,1,"MD Anderson and LBIO are hereinafter individually referred to as a ""Party"" and are collectively known as the ""Parties""."
+org_d00d37648325,1,1,1,KENNETH TURPIN
+org_d0505fafd51d,1,1,1,First Data Merchant Services Corporation
+org_d0570a90d439,1,1,1,"XACCT Technologies, Inc."
+org_d0aa8c795b84,1,1,1,BANC OF AMERICA PREFERRED FUNDING CORPORATION
+org_d0c0981eae96,1,1,1,JOHN ROGERS
+org_d12ba6642651,1,1,1,"""you,"" ""your"" or ""Franchisee"""
+org_d17ef32acc42,1,1,1,"FuelCell Energy, Inc."
+org_d1990f97a1f4,1,1,1,Producer
+org_d1dcc4a807ec,1,1,1,"Blue Hills Bancorp, Inc."
+org_d1f02005dc3c,1,1,1,COMPANION HEALTHCARE TECHNOLOGIES CORP
+org_d217c58b8272,1,1,1,MediaCo Holding Inc.
+org_d260551d407e,1,1,1,JHU
+org_d35df329a7f7,1,1,1,"VÄRDE INVESTMENT PARTNERS (OFFSHORE) MASTER, L.P."
+org_d37b1fecfb72,1,1,1,Airspan
+org_d3e3012291ef,1,1,1,"Chase Bank USA, N.A. (?Chase?)"
+org_d3fb9f02117b,1,1,1,"(""SLD"")"
+org_d41e7dfbc020,1,1,1,"Japan, Fujitsu Semiconductor Limited"
+org_d445c69d8f45,1,1,1,HSWI
+org_d4ef0c1431e0,1,1,1,Otis
+org_d5002ba6a35b,1,1,1,ABS Telecom plc
+org_d54475fcd421,1,1,1,NTC
+org_d5450b18c552,1,1,1,T-Mobile
+org_d574bb52c04f,1,1,1,Dr. Murray
+org_d58022bfee9f,1,1,1,"StartEngine Crowdfunding, Inc."
+org_d59eb1a2a7d2,1,1,1,"Antares Pharma, Inc."
+org_d691ae9bfee4,1,1,1,CyberShop
+org_d6a5eb997e65,1,1,1,Summa Four Inc.
+org_d6d74810bd58,1,1,1,"(the ""Parties"" or ""Joint Venturers"" if referred to collectively, or the ""Party"" or Joint Venturer"" if referred to singularly)"
+org_d6db21ddecbb,1,1,1,"United Airlines, Inc."
+org_d6f704bbf5a3,1,1,1,"Company and Consultant shall sometimes be referred to herein singularly as a ""Party"" or collectively as the ""Parties"" to this Agreement."
+org_d73f63a012c3,1,1,1,Sumitomo Mitsui Banking Corporation
+org_d7672af5c565,1,1,1,Rio Royal LLC
+org_d76f86713d06,1,1,1,Great Lakes Gas Transmission Limited Partnership
+org_d7830e1b3835,1,1,1,d/b/a IMRS INC.
+org_d7aacf1261ba,1,1,1,"Nippon Shinyaku Company, Ltd."
+org_d7aae76434f2,1,1,1,STAAR
+org_d7b22e365268,1,1,1,ABP TRUST
+org_d7d34020954e,1,1,1,OICL
+org_d866a37ad0a0,1,1,1,"each and both of them ""Recipient"""
+org_d873b34373b5,1,1,1,"""Parties"" shall mean OICL and QIWI, together, and each of them a ""Party"";"
+org_d877a0fdd983,1,1,1,"salesforce.com, inc."
+org_d88d63f27ead,1,1,1,Sanofi Pasteur
+org_d8b38ae8e4bd,1,1,1,The Joint Corp.
+org_da15caaee9de,1,1,1,Individual
+org_da36b2f51d58,1,1,1,Tele 2 AB
+org_da47aa124398,1,1,1,"(hereinafter ""You"" or by reference ""Franchisee"", or ""Your"")"
+org_da4e8bbdebb4,1,1,1,"Miltenyi and Bellicum are sometimes referred to herein individually as a ""Party"" and collectively as the ""Parties."""
+org_da61e69ce01b,1,1,1,"WPT Enterprises, Inc."
+org_da6c2bac961b,1,1,1,APT Satellite Telecommunications Limited
+org_da758b9248eb,1,1,1,Marv
+org_da7e231b952e,1,1,1,"K iosk  Concep t s ,   I nc"
+org_daa762b9cf31,1,1,1,Redwater LLC
+org_dae8b11e5535,1,1,1,"collectively, the ""Principals"" and individually,                a ""Principal"""
+org_daf38c921306,1,1,1,"SABCO RACING, INC."
+org_db095a62195a,1,1,1,each other party hereto identified on the signature  page(s) hereto
+org_db6525d9bedf,1,1,1,"YA Global Investments II (U.S.), Ltd."
+org_db9d68fdc966,1,1,1,K*TEC OPERATING CORP.
+org_dba6b9bf4845,1,1,1,"Airsopure International Group, Inc."
+org_dbe42cc09c16,1,1,1,Array
+org_dc0e68eab0b8,1,1,1,Blue Hills Bank
+org_dc365e79d41c,1,1,1,North
+org_dca18746137b,1,1,1,Endorser
+org_dca6ec9510fc,1,1,1,SIERRA
+org_dcbc1bb86e0e,1,1,1,'the Manufacturer'
+org_dccc5d01dabc,1,1,1,Prime
+org_dd0d1884cb1f,1,1,1,Marathon Partners L.P.
+org_dd2f25f9e3b8,1,1,1,TT dotCom Sdn Bhd
+org_dd4cb9cf52f0,1,1,1,Philips
+org_dd6957aedb3d,1,1,1,"Seller and Buyer are referred to individually at times as a ""Party"" and collectively at times as the ""Parties""."
+org_dd89bcfb330b,1,1,1,Fonterra (USA) Inc.
+org_dd96df433738,1,1,1,"the ""Company"" or ""Phreesia"""
+org_ddb2f49b2688,1,1,1,"""Gulf Oil"" and, together with Gulf Houghton and Gulf International, the ""Sellers"" and each, a ""Seller"")"
+org_ddc2c8cb2e21,1,1,1,Dacom Corporation
+org_ddcaff469655,1,1,1,Deutsche Bank
+org_ddce39109447,1,1,1,"Solutions Vending International, Inc"
+org_ddea27ed542c,1,1,1,"Goosehead Insurance Agency, LLC"
+org_de25fe1b8537,1,1,1,Palmer Square Capital BDC Inc.
+org_de974cea6f89,1,1,1,The Sterling/Winters Co.
+org_dea46da58a57,1,1,1,"Oxbow and Global each may be referred to from time to time herein as a ""Party"" and collectively as the ""Parties""."
+org_ded192dddc5e,1,1,1,"the ""Underwriter"""
+org_df03d10f9341,1,1,1,Transaction Entities
+org_df1f3a383390,1,1,1,ARCONIC ROLLED PRODUCTS CORP.
+org_df35f4172ff4,1,1,1,Operating Partnership
+org_df8280ba747e,1,1,1,"DAVID DUVAL ENTERPRISES, INC."
+org_dfaf161897d7,1,1,1,"together with its successors and assigns, if any, ""Lessor"""
+org_dfcc7d497cf7,1,1,1,CRO
+org_e00242aee437,1,1,1,S2K Financial LLC
+org_e00245cc5665,1,1,1,AEIS
+org_e00ccc95d97b,1,1,1,"Vertex Energy Operating, LLC"
+org_e03ff190d15d,1,1,1,ENVISION
+org_e045fc3a764c,1,1,1,FDMS
+org_e05135f09d78,1,1,1,VNI
+org_e09a1c85140c,1,1,1,DSS
+org_e0cbd428e0d6,1,1,1,Athens Federal Community Bank
+org_e0e4548df88a,1,1,1,ISO
+org_e0e926e2a43e,1,1,1,Zynga US
+org_e0ea158c5b0a,1,1,1,TOM Online (BVI) Limited
+org_e0f625957934,1,1,1,"Nexstar Broadcasting of Peoria, L.L.C."
+org_e0f6feafd9b3,1,1,1,F ranch i so r
+org_e111c3429064,1,1,1,General Electric Capital Corporation
+org_e118aae104b5,1,1,1,Harpoon
+org_e133002aa06f,1,1,1,"Emerson HealthCare, LLC"
+org_e137e994a1b8,1,1,1,"SFJ Pharmaceuticals X, Ltd."
+org_e172ba147e1a,1,1,1,MODUS MEDIA INTERNATIONAL
+org_e178fd6f3cbf,1,1,1,"Physician Sales & Service, Inc."
+org_e186022d0931,1,1,1,NICE
+org_e18e964234e4,1,1,1,"(together the ""Parties"" each a ""Party"")"
+org_e1b683e26a3a,1,1,1,Vertex
+org_e1cfcc10324c,1,1,1,Aimmune
+org_e20b371fd4b7,1,1,1,"""Nissin Holding"")"
+org_e20e825b50b7,1,1,1,NEW YORK LIFE INSURANCE AND ANNUITY CORPORATION
+org_e21bcebae0ad,1,1,1,Ingevity Corporation
+org_e224e66fb84c,1,1,1,ExxonMobil
+org_e2789ade3abe,1,1,1,Nuveen AMT-Free Municipal Credit Income Fund
+org_e279812519dc,1,1,1,"D-Beta One GP, LLC"
+org_e27f1a0c507d,1,1,1,"SIGA and MMT are sometimes referred to individually as a ""Party"" and collectively as the ""Parties"". RECITALS"
+org_e31ab643c44f,1,1,1,Member
+org_e32d001e41f8,1,1,1,HERC RENTALS INC.
+org_e32d20a53336,1,1,1,"Hunan Ruixi Financial Leasing Co., Ltd"
+org_e33c8c5832dd,1,1,1,Bloom Burton & Co. Ltd.
+org_e33e4ed8c1d2,1,1,1,AbbVie Biotechnology Ltd
+org_e373a4b18219,1,1,1,The Communications Authority of Thailand
+org_e3f1244417b7,1,1,1,"Gunston Consulting, LLC"
+org_e3f5d8b165c1,1,1,1,"VIVINT SOLAR, INC."
+org_e43c9780c5c3,1,1,1,"Cutanea Life Sciences, Inc."
+org_e44b247c5e10,1,1,1,"HealthPlan Services, Inc."
+org_e46a0fe2fb31,1,1,1,U.S. Affiliate
+org_e47125968b3b,1,1,1,Parent
+org_e492d691b0c9,1,1,1,Astellas
+org_e52031434384,1,1,1,Lucent Technologies Inc.
+org_e520bb33e687,1,1,1,GWG
+org_e5544616cdfa,1,1,1,Blackstone / GSO Long-Short Credit Income Fund
+org_e5901de58991,1,1,1,"PC Financial and Mobimagic are individually referred to herein each as a ""Party"" and collectively as the ""Parties."""
+org_e59a19b59a9f,1,1,1,THC
+org_e5c95535c1ca,1,1,1,Neoforma
+org_e5ffc6787cb3,1,1,1,INVASIX LTD.
+org_e612c47ffdc7,1,1,1,American United Life Insurance Company
+org_e6801b2fa421,1,1,1,"Fitness Publications, Inc."
+org_e68114ecb3c4,1,1,1,CAPSUGEL
+org_e684d0773b64,1,1,1,"Allscripts Healthcare, LLC"
+org_e68976e1eefb,1,1,1,Purolator
+org_e69a35e88ea7,1,1,1,"hereinafter indistinctly referred to as ""Ferrer"" and/or ""Supplier"""
+org_e6b2c45e1c38,1,1,1,"EDIETS.COM, INC."
+org_e7167f2183e9,1,1,1,"R. C. Boyd Enterprises, LLC"
+org_e719b2c70aed,1,1,1,XYBERNAUT CORPORATION
+org_e72d95c8d1ae,1,1,1,ROANOKE GAS COMPANY
+org_e7625318648e,1,1,1,"Allied Esports International, Inc."
+org_e76917bc4dc2,1,1,1,"""SpinRecords.com""  or  ""Client"""
+org_e7722ccdbf4d,1,1,1,MSL
+org_e77b141e2388,1,1,1,Holding Company
+org_e782191f9dda,1,1,1,"Capsugel US, LLC"
+org_e78af0fb9419,1,1,1,JRVS
+org_e79afbc118f6,1,1,1,GSK
+org_e800582d9ba2,1,1,1,White Hat SP GP LLC
+org_e81dfe69841a,1,1,1,King
+org_e82203fde9ae,1,1,1,RICK SMITH ENTERPRISES
+org_e827bf1120f5,1,1,1,"Rise (Tianjin) Education Information Consulting Co., Ltd."
+org_e841114084e3,1,1,1,Rubicon
+org_e914d68f72db,1,1,1,IAC
+org_e92196f66034,1,1,1,"RM ELECTRONICS, INC."
+org_e936d2cf7fe1,1,1,1,"together with PHLVIC, ""PHL Variable"""
+org_e93db8429599,1,1,1,"2THEMART.COM, INC."
+org_e95afdd6d1ae,1,1,1,Care G. B. Plus Ltd.
+org_e9cb25bcb032,1,1,1,"Wade Enterprises, Athlete and together with Naked, are each referred to herein as a ""Party"" and collectively, the ""Parties""."
+org_ea103d6cb5c3,1,1,1,ITS
+org_ea237a899881,1,1,1,Notes Trustee
+org_ea25b1785f0f,1,1,1,AFSL
+org_eab110d291a7,1,1,1,"HPS MEZZANINE PARTNERS II OFFSHORE GP, L.P."
+org_eac8a9d07217,1,1,1,Skype Holding
+org_eb111908185c,1,1,1,Turnkey Capital Inc.
+org_eb2b3b207593,1,1,1,"Bluefly, Inc."
+org_eb48295f8836,1,1,1,"AFSALA  Bancorp,  Inc."
+org_eb4ed6ba00fb,1,1,1,Galaxy Telnet SRL
+org_eb8a5761926b,1,1,1,Pareteum Corporation
+org_eba4ae33f54a,1,1,1,Galaxy
+org_ebdf1495ecff,1,1,1,"Shenzhen iDreamSky Technology Co., Ltd."
+org_ec61b7a56b24,1,1,1,PlanetCAD Inc. (formerly known as Spatial Technology Inc.)
+org_ec64031c0abe,1,1,1,Sphere 3D Corp.
+org_ed027c1a026a,1,1,1,PRIME OFFSHORE L.L.C.
+org_ed12b65369a0,1,1,1,"Manufacturers' Services Western US Operations, Inc."
+org_ed1466f91031,1,1,1,Bunker One (USA) Inc.
+org_ed231d6c79e2,1,1,1,its associated chapter 11 debtors in possession
+org_ed48c665dfdb,1,1,1,Shanghai SINA Leju Information Technology Co. Ltd.
+org_ed4df32e7ee5,1,1,1,"SIGA TECHNOLOGIES, INC."
+org_ed647e4e01c3,1,1,1,Cherry Hill Mortgage Investment Corp.
+org_ed7fca7a5ebb,1,1,1,"D2 Technologies, Inc."
+org_eda3bc639599,1,1,1,"ARCA U.S. TREASURY FUND,"
+org_edba5cb06037,1,1,1,S2K
+org_edbceb5a76ec,1,1,1,Biopure Corporation
+org_edfbbbc38b39,1,1,1,"ENERGY XXI USA, INC."
+org_ee02611eea0b,1,1,1,"D-Beta One Blocker EQ, Ltd."
+org_ee03caf0fdb6,1,1,1,"SEATTLE SOFTWARE DEVELOPERS, Inc."
+org_ee175a3b460e,1,1,1,ebix
+org_ee2836fac278,1,1,1,"collectively, the ""Borrowers"""
+org_ee4392f951f8,1,1,1,"""Igene""; collectively with T&L, the ""Parties"""
+org_ee83d1a7e51c,1,1,1,"Wilmington Savings Fund Society, FSB"
+org_eeb5b38866f9,1,1,1,Teardrop Putter Corporation
+org_eed2036cbe1f,1,1,1,UTC
+org_eef739863bc3,1,1,1,"APH HOLDINGS, L.P."
+org_ef1c4b45f2ed,1,1,1,Services
+org_ef7546515ae9,1,1,1,"TIME LIFE, INC."
+org_eff9f8260227,1,1,1,Lessor
+org_f042ea959192,1,1,1,"Foundation Medicine, Inc"
+org_f0447685e9c9,1,1,1,"National Credit Report.com, LLC"
+org_f05520ef242d,1,1,1,"""NVOS"")"
+org_f071e06224fa,1,1,1,"SMART RX SYSTEMS, INC."
+org_f0a1530c6e74,1,1,1,Electric City of Illinois L.L.C.
+org_f0ee28bf9f55,1,1,1,ARES TRADING SA
+org_f0fa7ee24612,1,1,1,"the ""ValueAct Designee"""
+org_f100397223d7,1,1,1,"Igene Biotechnology, Inc."
+org_f10c1f6a3801,1,1,1,"""Veoneer US"" and together with Veoneer AB, the ""Veoneer Parties"""
+org_f1454f676ceb,1,1,1,CBC
+org_f15c16b99f82,1,1,1,Tiger
+org_f176cb6205c2,1,1,1,Counterparty
+org_f189ce0247e1,1,1,1,"SUNTRON-IOWA, INC."
+org_f1a82dcc0493,1,1,1,"LifeUSA/  Envision  Health,  Inc."
+org_f1a9253d96d5,1,1,1,PC Financial
+org_f1cc1d4dd002,1,1,1,"Compass Point Research & Trading, LLC"
+org_f21a59ff94d3,1,1,1,iMine Corporation
+org_f299ab057b66,1,1,1,KITOV Pharma Ltd.
+org_f2a101ac5e13,1,1,1,KIROMIC BIOPHARMA Inc.
+org_f2a9507a0ee2,1,1,1,Jeffrey Hanuscin
+org_f2ba466dbd6a,1,1,1,"National CineMedia, LLC"
+org_f2c5c1e8f6bf,1,1,1,"Harpoon Therapeutics, Inc."
+org_f2e4658930bc,1,1,1,Liquidmetal
+org_f390364f2243,1,1,1,"Lion Biotechnologies, Inc."
+org_f3a1afe6622a,1,1,1,NeoMedia Micro Paint Repair
+org_f3c02f1fe55f,1,1,1,"Each of Calm and XSPA may be referred to herein individually as a ""Party"" and collectively as the ""Parties""."
+org_f409a8f91cff,1,1,1,Nantz
+org_f42dd506cbd3,1,1,1,"Skype Technologies, S.A."
+org_f42f37739456,1,1,1,Reynolds Group Holdings Inc.
+org_f43c7b93298a,1,1,1,Antares
+org_f4bb6e6c2fbc,1,1,1,Veoneer AB
+org_f4bf4555bbfe,1,1,1,EMV
+org_f4d9a218f88d,1,1,1,AISG GP LTD.
+org_f54bd8ceeefd,1,1,1,RGHI
+org_f559110de588,1,1,1,2205925 Ontario Limited
+org_f5ab060a4195,1,1,1,QIWI plc
+org_f5d36c673cea,1,1,1,FUSION
+org_f60a9a3fcfad,1,1,1,FCE
+org_f6a712851165,1,1,1,"D-Beta One Growth and Opportunity Fund Offshore, LP"
+org_f6bd2c22922e,1,1,1,The Johns Hopkins University
+org_f73f3694e302,1,1,1,Whitesmoke Inc.
+org_f79af41f768a,1,1,1,"Flotek Chemistry, LLC"
+org_f7c17c06e97f,1,1,1,"ebix.com, Inc."
+org_f8b1acf75cf4,1,1,1,Backhaul
+org_f8f8adf3ff19,1,1,1,PlanetCAD
+org_f92976c10f93,1,1,1,"""SFDC"" or ""Salesforce"""
+org_f93e68ee916f,1,1,1,The Babcock & Wilcox Company
+org_f9505a739a8f,1,1,1,VIP
+org_f980033eb487,1,1,1,"Xi'an Zhonghong New Energy Technology Co., Ltd."
+org_f9b7dde367b5,1,1,1,"Violin Memory, Inc."
+org_f9c3fd438f92,1,1,1,HEALTHCENTRAL.COM INC.
+org_f9ca0cbd4213,1,1,1,VESA EQUITY INVESTMENT S.À R.L.
+org_f9ddee9693a1,1,1,1,ICC
+org_f9f4d2dcdf52,1,1,1,Securian Funds Trust
+org_f9f5b084041b,1,1,1,StarHub
+org_f9f5d19b1852,1,1,1,"BorrowMoney.com, inc"
+org_fa073178b086,1,1,1,"Vayyar and Reseller shall be referred to individually as ""Party"" and collectively as ""Parties""."
+org_fa3ff3bf4fe7,1,1,1,Clickstream Corporation
+org_fa793365387c,1,1,1,CERENCE INC.
+org_fa79d4746c21,1,1,1,Exact
+org_fa81aee8a537,1,1,1,Deutsche Bank Trust Company America
+org_fa82b99ddf0e,1,1,1,PA MHC
+org_fa95a553c1f5,1,1,1,"eFashion Solutions, LLC"
+org_fac2eb649d79,1,1,1,Belgacom S.A.
+org_faee627f6917,1,1,1,Hydron
+org_fb0714822057,1,1,1,ChipMOS
+org_fbb43c052acf,1,1,1,ABG
+org_fbd98b956a6f,1,1,1,"WYZZ Licensee, Inc."
+org_fbf6a3aa2cdf,1,1,1,"Eastern Telecommunications Philippines, Incorporated"
+org_fc10fe70029a,1,1,1,"STW and COFS are sometimes individually referred to as a ""Party"" and collectively referred to as the ""Parties."""
+org_fc4484fa1a0a,1,1,1,VET TECH
+org_fc93274fd6a7,1,1,1,"Berkeley Lights, Inc."
+org_fcc927d9ac81,1,1,1,"T&B Seminars, Inc."
+org_fcd66a249037,1,1,1,"Technology Health, Inc."
+org_fcd777fb762f,1,1,1,Amsterdam  Federal Savings and Loan  Association
+org_fcd89d77c48d,1,1,1,ECOPETROL S.A.
+org_fce581aec4d3,1,1,1,JAMES W. NANTZ III
+org_fcf972c330ea,1,1,1,"also known as Stryker Orthopaedics   (""Stryker"")"
+org_fd164a19e764,1,1,1,Channel Partner
+org_fd50ccabba47,1,1,1,"""QIWI"", and, together with its Affiliates, ""QIWI Group"""
+org_fd6fdcdc46e8,1,1,1,UBS ONCOLOGY IMPACT FUND L.P.
+org_fd77b131f0ea,1,1,1,SYSTEMS APPLICATIONS PRODUCTS (AFRICA) (PTY) LIMITED
+org_fdabb5887721,1,1,1,LEO PHARMA A/S
+org_fdbad41a642e,1,1,1,CRO Consulting (Pty) Limited
+org_fe05f38cb0fa,1,1,1,Oriental Financial Group Inc.
+org_fe1f760e6d31,1,1,1,"INTERNATIONAL TEST SYSTEMS, INC."
+org_fe33a77d061e,1,1,1,"MERCATA, Inc."
+org_fe4c7eb2ee8a,1,1,1,"Eton Pharmaceuticals, Inc."
+org_fe554f19ddac,1,1,1,UNBJ
+org_fe72438d96f5,1,1,1,"CNS Pharmaceuticals, Inc."
+org_fed2a87c0090,1,1,1,"""Party"" means Array or Ono, individually; and ""Parties"" means Array and Ono, collectively."
+org_fee93dc653f1,1,1,1,EmployeeCo
+org_fef10d92c9c2,1,1,1,"(individually the ""Member"" and collectively the ""Members"""
+org_fef33e108709,1,1,1,Digital Cinema Destinations Corp.
+org_ff191b8e2fd6,1,1,1,HARVEST CAPITAL STRATEGIES LLC
+org_ff1f60441825,1,1,1,"Bachem Americas, Inc."
+org_ff281bc746e1,1,1,1,InfinixSoft Global LLC
+org_ff406d6b0c39,1,1,1,ZANOTTI EAST INC.
+org_ff6fed4d879e,1,1,1,"Loop Industries, Inc."
+org_ffbe7636b1c0,1,1,1,"""FTE"" or ""Subcontractor"""
+org_ffea88a299fb,1,1,1,Bachem
